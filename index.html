@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIANAI World</title>
+<meta name="description" content="MIANAI World · Naiara Saiz: Método GYMIANAI, clases privadas y retiros de yoga y pilates en Cap Cana y Costa Rica, guías MIANAI Abroad, libro Destino y PodMianai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F3EE}
+a{color:#1C1917}a:hover{color:#7D6545}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:400}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.kb{animation:kb 16s cubic-bezier(.2,.6,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.rise{animation:rise 1.4s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.3s}.d2{animation-delay:.6s}.d3{animation-delay:.9s}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq{display:flex;width:max-content;animation:mq 45s linear infinite}
+.zoom{overflow:hidden}.zoom img{transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}.zoom:hover img{transform:scale(1.06)}
+.btn{transition:background .5s,color .5s,letter-spacing .5s}.btn:hover{letter-spacing:.34em}
+.row{transition:background .5s}.row:hover{background:#FBF8F3}
+.opt{transition:background .4s,color .4s,border-color .4s}
+@media(prefers-reduced-motion:reduce){.kb,.rise,.mq{animation:none}}
+</style>
+<style>html{scroll-behavior:smooth}img{max-width:100%}</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div style="font-family: Jost, system-ui, sans-serif; font-weight: 300; color: #1C1917; background: #F7F3EE; width: 100%">
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(247,243,238,0.96); border-bottom: 1px solid #E6DED4">
+<nav style="max-width: 1320px; margin: 0 auto; padding: 20px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px">
+<a href="index.html" style="font-family: 'Cormorant Garamond', serif; font-size: 21px; letter-spacing: 0.36em; text-decoration: none">MIANAI WORLD</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 10px; font-weight: 400; letter-spacing: 0.24em; text-transform: uppercase">
+<a href="metodo.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid transparent">Método</a>
+<a href="clases.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid transparent">Clases privadas y retiros</a>
+<a href="libro.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid transparent">Libro y podcast</a>
+<a href="abroad.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid transparent">MIANAI Abroad</a>
+<!--LANG--><span style="display: flex; gap: 8px; align-items: center; letter-spacing: 0.2em"><span style="color: #1C1917; font-weight: 500">ES</span><span style="color: #B89B72">·</span><a href="index-en.html" style="text-decoration: none; color: #6B625C">EN</a></span><!--/LANG-->
+<a class="btn" href="{{linkReservar}}" style="background: #1C1917; color: #F7F3EE; text-decoration: none; padding: 12px 22px">Reservar</a>
+</div>
+</nav>
+</header>
+<!-- HERO -->
+<section style="position: relative; min-height: 780px; display: flex; flex-direction: column; color: #F7F3EE; overflow: hidden">
+<img class="kb" src="img/terraza-atardecer.jpg" alt="Atardecer sobre el Pacífico desde una terraza" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%">
+<div style="position: absolute; inset: 0; background: rgba(20,17,15,0.4)"></div>
+<div style="position: relative; flex: 1; max-width: 860px; margin: 0 auto; padding: 120px 40px 110px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 24px">
+<span class="rise" style="font-size: 10px; font-weight: 400; letter-spacing: 0.5em; text-transform: uppercase; color: #E8DCC8">Naiara Saiz · Mente, cuerpo y alma</span>
+<h1 class="rise d1" style="margin: 0; font-size: 50px; font-weight: 300; line-height: 1.25; letter-spacing: 0.24em; text-transform: uppercase">Mianai World</h1>
+<div class="rise d2" style="width: 48px; height: 1px; background: #CDB58E"></div>
+<p class="rise d2" style="margin: 0; font-size: 15px; line-height: 1.85; color: #EFE7DC; max-width: 560px">Un método para transformar tu vida desde dentro, clases privadas y retiros de bienestar en el Caribe y Costa Rica, guías para trabajar en Europa, un libro y un podcast.</p>
+<div class="rise d3" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 6px">
+<a class="btn" href="metodo.html" style="background: #F7F3EE; color: #1C1917; text-decoration: none; padding: 16px 30px; font-size: 10px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Descubrir el Método</a>
+<a class="btn" href="clases.html" style="border: 1px solid rgba(247,243,238,0.75); color: #F7F3EE; text-decoration: none; padding: 15px 30px; font-size: 10px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Retiros 2027</a>
+</div>
+</div>
+<div style="position: relative; border-top: 1px solid rgba(232,220,200,0.3); overflow: hidden; padding: 14px 0">
+<div class="mq" style="gap: 56px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 17px; color: #E8DCC8; white-space: nowrap">
+<span>Método GYMIANAI</span><span>✦</span><span>Cap Cana</span><span>✦</span><span>Manuel Antonio</span><span>✦</span><span>Retiros</span><span>✦</span><span>MIANAI Abroad</span><span>✦</span><span>Destino</span><span>✦</span><span>PodMianai</span><span>✦</span>
+<span>Método GYMIANAI</span><span>✦</span><span>Cap Cana</span><span>✦</span><span>Manuel Antonio</span><span>✦</span><span>Retiros</span><span>✦</span><span>MIANAI Abroad</span><span>✦</span><span>Destino</span><span>✦</span><span>PodMianai</span><span>✦</span>
+</div>
+</div>
+</section>
+
+<!-- METODO DESTACADO -->
+<section style="background: #1C1917; color: #F7F3EE">
+<div style="max-width: 1320px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: stretch">
+<div class="zoom" style="flex: 1 1 480px; min-height: 640px; position: relative">
+<img src="img/playa-atardecer.jpg" alt="Atardecer en la playa" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 32px; top: 32px; background: rgba(247,243,238,0.94); color: #1C1917; padding: 12px 18px; font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase">Edición 1 · {{faltaEd1}}</span>
+</div>
+<div style="flex: 1 1 560px; min-width: 0; padding: 96px 72px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #CDB58E">El programa estrella</span>
+<h2 style="margin: 0; font-size: 64px; line-height: 1.0">Método GYMIANAI</h2>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 24px; line-height: 1.45; color: #E8DCC8">Deja de repetir los mismos patrones. Empieza a vivir desde la mujer que eliges ser.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.85; color: #CFC6BE">Un programa online para mujeres que quieren revisar sus patrones en las relaciones, el dinero, el merecimiento y el bienestar. Mente, cuerpo y alma, en tres fases y con práctica diaria.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; font-family: 'Cormorant Garamond', serif; font-size: 22px; padding: 18px 0; border-top: 1px solid #4A433F; border-bottom: 1px solid #4A433F"><span><i style="color: #CDB58E">I.</i> Descubrir</span><span><i style="color: #CDB58E">II.</i> Reconstruir</span><span><i style="color: #CDB58E">III.</i> Expandir</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px">
+<a class="btn" href="metodo.html" style="background: #F7F3EE; color: #1C1917; text-decoration: none; padding: 20px 40px; font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Conocer el método</a>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 30px">963 €</span>
+<span style="font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: #A89F97">20 plazas por edición</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- RETIROS TEASER -->
+<section style="position: relative; overflow: hidden; color: #F7F3EE">
+<img src="img/nauyaca-hd.jpg" alt="Catarata Nauyaca en Costa Rica" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+<div style="position: absolute; inset: 0; background: rgba(20,17,15,0.55)"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 130px 40px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 48px">
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 20px">
+<span style="font-size: 11px; letter-spacing: 0.46em; text-transform: uppercase; color: #E8DCC8">Retiros 2027 · Plazas muy limitadas</span>
+<h2 style="margin: 0; font-size: 72px; font-weight: 300; line-height: 0.98">Cinco días<br><i>para volver a ti</i></h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.85; color: #EFE7DC; max-width: 520px">Parejas y singles en Manuel Antonio (Costa Rica) y retiros de lujo en villas privadas de Cap Cana.</p>
+</div>
+<div style="flex: 0 1 380px; display: flex; flex-direction: column; gap: 0; border-top: 1px solid rgba(232,220,200,0.5)">
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid rgba(232,220,200,0.3)"><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px">8 – 12 feb · Parejas</span><span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #E8DCC8">Costa Rica</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid rgba(232,220,200,0.3)"><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px">15 – 19 feb · Singles</span><span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #E8DCC8">Costa Rica</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid rgba(232,220,200,0.3)"><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px">Noviembre · Lujo</span><span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #E8DCC8">Cap Cana</span></div>
+<div style="display: flex; gap: 14px; margin-top: 24px; flex-wrap: wrap">
+<a class="btn" href="clases.html" style="background: #F7F3EE; color: #1C1917; text-decoration: none; padding: 20px 40px; font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Ver clases y retiros</a>
+<a class="btn" href="{{linkRetiros}}" style="border: 1px solid rgba(247,243,238,0.75); color: #F7F3EE; text-decoration: none; padding: 19px 40px; font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Solicitar plaza</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PUERTAS -->
+<section style="background: #FFFFFF; border-top: 1px solid #E6DED4">
+<div style="max-width: 1320px; margin: 0 auto; padding: 120px 40px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #7D6545">El universo MIANAI</span>
+<h2 style="margin: 0; font-size: 58px; line-height: 1.02">Elige tu <i>camino</i></h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px">
+<a href="clases.html" style="text-decoration: none; color: #1C1917; display: flex; flex-direction: column; gap: 22px">
+<div class="zoom" style="height: 460px; position: relative"><img src="img/villa-pool.jpg" alt="Piscina infinita en villa" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">GYMIANAI</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1.05">Clases privadas y retiros</span>
+<span style="font-size: 15px; line-height: 1.75; color: #4A433F">Clases privadas de yoga y pilates en tu villa, y retiros exclusivos en Costa Rica y Cap Cana.</span>
+<span class="btn" style="align-self: flex-start; background: #1C1917; color: #F7F3EE; padding: 16px 30px; font-size: 10px; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase">Ver clases y retiros</span>
+</a>
+<a href="libro.html" style="text-decoration: none; color: #1C1917; display: flex; flex-direction: column; gap: 22px">
+<div class="zoom" style="height: 460px; position: relative"><img src="img/playa-caballos.jpg" alt="Caballos en la orilla del mar" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">Destino · PodMianai</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1.05">Libro y podcast</span>
+<span style="font-size: 15px; line-height: 1.75; color: #4A433F">Mi historia, sin filtros, y conversaciones para cuestionarlo todo.</span>
+<span class="btn" style="align-self: flex-start; background: #1C1917; color: #F7F3EE; padding: 16px 30px; font-size: 10px; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase">Ver libro y podcast</span>
+</a>
+<a href="abroad.html" style="text-decoration: none; color: #1C1917; display: flex; flex-direction: column; gap: 22px">
+<div class="zoom" style="height: 460px; position: relative"><img src="img/holanda.jpg" alt="Canal en Holanda" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">MIANAI Abroad</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1.05">Trabajar en Europa</span>
+<span style="font-size: 15px; line-height: 1.75; color: #4A433F">Guías para trabajar y vivir en Holanda y Suiza con pasaporte europeo.</span>
+<span class="btn" style="align-self: flex-start; background: #1C1917; color: #F7F3EE; padding: 16px 30px; font-size: 10px; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase">Ver las guías</span>
+</a>
+</div>
+</div>
+</section>
+
+<!-- HISTORIA -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 130px 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 80px">
+<div class="zoom" style="flex: 0 1 420px; height: 540px"><img src="img/villa-interior.jpg" alt="Naiara trabajando desde una villa" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #7D6545">Sobre mí</span>
+<h2 style="margin: 0; font-size: 58px; line-height: 1.02">Hola, soy <i>Naiara</i></h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.85; color: #4A433F">Coach de fitness, life coach y profesora de yoga y pilates, graduada en Recursos Humanos y autora de <i>Destino</i>. He vivido en España, Estados Unidos, Costa Rica y República Dominicana, y he convertido todo lo aprendido en un universo con un único propósito: que vivas con más libertad, en tu cuerpo, en tu mente y en el mundo.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 48px; padding-top: 22px; border-top: 1px solid #E6DED4">
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 44px">113K</span><span style="font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: #6B625C">Comunidad</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 44px">+200</span><span style="font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: #6B625C">Personas acompañadas</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 44px">300 h</span><span style="font-family: Jost, sans-serif; font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: #6B625C">Formación en yoga</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px">
+<a class="btn" href="libro.html" style="background: #1C1917; color: #F7F3EE; text-decoration: none; padding: 20px 40px; font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Leer mi historia · Destino</a>
+<a class="btn" href="metodo.html" style="border: 1px solid #1C1917; color: #1C1917; text-decoration: none; padding: 19px 40px; font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Trabajar conmigo</a>
+</div>
+</div>
+</section>
+
+<!-- FUTURO -->
+<section style="background: #EDE5DA">
+<div style="max-width: 1240px; margin: 0 auto; padding: 120px 40px; display: flex; flex-direction: column; gap: 52px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #7D6545">Próximamente</span>
+<h2 style="margin: 0; font-size: 56px; line-height: 1.02">El futuro de <i>MIANAI</i></h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.85; color: #4A433F; max-width: 560px">Nuevos proyectos que ya están en camino dentro del universo MIANAI.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1px; background: #D9CCBF; border: 1px solid #D9CCBF">
+<div style="background: #F7F3EE; padding: 48px 44px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">Muy pronto</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 40px; letter-spacing: 0.1em">SWIMIANAI</span>
+<span style="font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #6B625C">Bikinis</span>
+<span style="font-size: 15px; line-height: 1.75; color: #4A433F">Nuestra marca de bikinis: diseño, elegancia y comodidad para tus días de sol.</span>
+<a href="https://instagram.com/swimianai" style="font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase; border-bottom: 1px solid #1C1917; padding-bottom: 5px; align-self: flex-start; text-decoration: none">@swimianai</a>
+</div>
+<div style="background: #F7F3EE; padding: 48px 44px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">Muy pronto</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 40px; letter-spacing: 0.1em">MIANAI Cosmetics</span>
+<span style="font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #6B625C">Cosmética natural</span>
+<span style="font-size: 15px; line-height: 1.75; color: #4A433F">Cosmética natural, sin químicos, pensada para respetar el pH de tu piel y tu cuerpo. Solo lo que te hace bien.</span>
+<a href="https://instagram.com/mianainaturalcosmetics" style="font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase; border-bottom: 1px solid #1C1917; padding-bottom: 5px; align-self: flex-start; text-decoration: none">@mianainaturalcosmetics</a>
+</div>
+</div>
+<div style="background: #1C1917; color: #F7F3EE; padding: 52px 56px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">Inversores y alianzas</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 34px; line-height: 1.15">¿Quieres invertir o crecer con MIANAI?</span>
+<span style="font-size: 14px; line-height: 1.75; color: #CFC6BE">Si te interesa invertir en alguno de nuestros proyectos o colaborar como marca, escríbeme y te envío la información.</span>
+</div>
+<a class="btn" href="mailto:info@gymianai.com?subject=Inversi%C3%B3n%20en%20MIANAI" style="background: #F7F3EE; color: #1C1917; text-decoration: none; padding: 20px 40px; font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Hablemos</a>
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section style="position: relative; overflow: hidden">
+<img src="img/cascada.jpg" alt="Cascada y poza turquesa en Costa Rica" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%">
+<div style="position: absolute; inset: 0; background: rgba(20,17,15,0.52)"></div>
+<div style="position: relative; max-width: 900px; margin: 0 auto; padding: 150px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 26px; color: #F7F3EE">
+<span style="font-size: 10px; letter-spacing: 0.5em; text-transform: uppercase; color: #E8DCC8">{{proximo}}</span>
+<h2 style="margin: 0; font-size: 72px; font-weight: 300; line-height: 1.0">Empieza por <i>ti</i></h2>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 8px">
+<a class="btn" href="metodo.html" style="background: #F7F3EE; color: #1C1917; text-decoration: none; padding: 20px 40px; font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Método GYMIANAI</a>
+<a class="btn" href="clases.html" style="border: 1px solid rgba(247,243,238,0.75); color: #F7F3EE; text-decoration: none; padding: 19px 40px; font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Retiros 2027</a>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #1C1917; color: #CFC6BE">
+<div style="max-width: 1320px; margin: 0 auto; padding: 72px 40px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; font-size: 14px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 24px; letter-spacing: 0.34em; color: #F7F3EE">MIANAI WORLD</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px">Mente, cuerpo y alma.</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 10px; font-weight: 400; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">Instagram</span>
+<a href="https://instagram.com/gymianai" style="color: #CFC6BE; text-decoration: none">@gymianai</a>
+<a href="https://instagram.com/mianai_world" style="color: #CFC6BE; text-decoration: none">@mianai_world</a>
+<a href="https://instagram.com/podmianai" style="color: #CFC6BE; text-decoration: none">@podmianai</a>
+<a href="https://instagram.com/naiara_saiz_" style="color: #CFC6BE; text-decoration: none">@naiara_saiz_</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 10px; font-weight: 400; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">TikTok</span>
+<a href="https://tiktok.com/@gymianai" style="color: #CFC6BE; text-decoration: none">@gymianai</a>
+<a href="https://tiktok.com/@mianaiabroad" style="color: #CFC6BE; text-decoration: none">@mianaiabroad</a>
+<a href="https://tiktok.com/@naiara_saiz" style="color: #CFC6BE; text-decoration: none">@naiara_saiz</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 10px; font-weight: 400; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">Contacto y reservas</span>
+<a href="mailto:info@gymianai.com" style="color: #F7F3EE; text-decoration: none; font-family: 'Cormorant Garamond', serif; font-size: 20px">info@gymianai.com</a>
+<a href="mailto:info@gymianai.com?subject=Reserva%20clase%20privada" style="color: #CFC6BE; text-decoration: none">Reservar clase privada</a>
+<a href="https://tally.so/r/o9MazV" style="color: #CFC6BE; text-decoration: none">Solicitar plaza en un retiro</a>
+<a href="metodo.html" style="color: #CFC6BE; text-decoration: none">Método GYMIANAI</a>
+<a href="mailto:info@gymianai.com?subject=Inversi%C3%B3n%20en%20MIANAI" style="color: #CDB58E; text-decoration: none">Invertir en MIANAI</a>
+</div>
+</div>
+</footer>
+
+</div>
+</template>
+<script>
+class DCLogic { constructor() { this.state = {}; } }
+class Component extends DCLogic {
+renderVals() {
+const p = this.props;
+const st = this.state || {};
+const hoy = new Date();
+const faltan = (iso) => { const d = Math.ceil((new Date(iso + 'T00:00:00') - hoy) / 86400000); return d > 1 ? 'Faltan ' + d + ' días' : d === 1 ? 'Mañana' : d === 0 ? 'Hoy' : 'En curso'; };
+const proxRet = [['2027-02-08', '8 – 12 febrero 2027 · Manuel Antonio'], ['2027-11-08', '8 – 12 noviembre 2027 · Cap Cana']].find(([d]) => new Date(d) > hoy);
+
+return {
+faltaEd1: faltan('2027-01-10').toLowerCase(),
+proximo: proxRet ? 'Próximo retiro · ' + proxRet[1] : 'Retiros 2027',
+linkReservar: p.linkReservar ?? 'mailto:info@gymianai.com?subject=Reserva%20GYMIANAI',
+linkEmail: p.linkEmail ?? 'mailto:info@gymianai.com',
+linkMaster: p.linkMaster ?? 'https://naiarafit.gumroad.com/l/owvyge',
+linkCurso: p.linkCurso ?? 'https://naiarafit.gumroad.com/l/zyzram',
+linkLibro: p.linkLibro ?? 'https://naiarafit.gumroad.com/l/kcaghn',
+linkGuia1: p.linkGuia1 ?? 'https://2928050002796.gumroad.com/l/xrlwfa',
+linkGuia2: p.linkGuia2 ?? 'https://2928050002796.gumroad.com/l/bzztka',
+linkRetiros: p.linkRetiros ?? 'https://tally.so/r/o9MazV',
+linkSpotify: p.linkSpotify ?? 'https://open.spotify.com/show/295Kn05jdA35t4zAADjrcH',
+linkYoutube: p.linkYoutube ?? 'https://www.youtube.com/@GYMIANAI',
+linkTiktokAbroad: p.linkTiktokAbroad ?? 'https://tiktok.com/@mianaiabroad'
+};
+}
+}
+
+const comp = new Component();
+comp.props = {"linkReservar": "mailto:info@gymianai.com?subject=Reserva%20GYMIANAI", "linkEmail": "mailto:info@gymianai.com", "linkMaster": "https://naiarafit.gumroad.com/l/owvyge", "linkCurso": "https://naiarafit.gumroad.com/l/zyzram", "linkLibro": "https://naiarafit.gumroad.com/l/kcaghn", "linkGuia1": "https://2928050002796.gumroad.com/l/xrlwfa", "linkGuia2": "https://2928050002796.gumroad.com/l/bzztka", "linkRetiros": "https://tally.so/r/o9MazV", "linkSpotify": "https://open.spotify.com/show/295Kn05jdA35t4zAADjrcH", "linkYoutube": "https://www.youtube.com/@GYMIANAI", "linkTiktokAbroad": "https://tiktok.com/@mianaiabroad"};
+(function () {
+  var tpl = document.getElementById('tpl');
+  var root = document.getElementById('app');
+  var HOLE = /\{\{\s*([\w.$]+)\s*\}\}/g;
+  function look(path, scope) {
+    if (path === 'true') return true;
+    if (path === 'false') return false;
+    var parts = path.split('.'), cur = scope;
+    for (var i = 0; i < parts.length; i++) { if (cur == null) return undefined; cur = cur[parts[i]]; }
+    return cur;
+  }
+  function sub(str, scope) {
+    var whole = str.match(/^\{\{\s*([\w.$]+)\s*\}\}$/);
+    if (whole) return look(whole[1], scope);
+    return str.replace(HOLE, function (_, p) { var v = look(p, scope); return v == null ? '' : v; });
+  }
+  function proc(node, scope, out) {
+    if (node.nodeType === 3) {
+      var t = node.nodeValue;
+      out.appendChild(document.createTextNode(t.indexOf('{{') > -1 ? String(sub(t, scope) == null ? '' : sub(t, scope)) : t));
+      return;
+    }
+    if (node.nodeType !== 1) return;
+    var tag = node.tagName.toLowerCase();
+    if (tag === 'sc-for') {
+      var list = sub(node.getAttribute('list'), scope) || [];
+      var as = node.getAttribute('as');
+      for (var i = 0; i < list.length; i++) {
+        var s2 = Object.create(scope); s2[as] = list[i]; s2.$index = i;
+        node.childNodes.forEach(function (c) { proc(c, s2, out); });
+      }
+      return;
+    }
+    if (tag === 'sc-if') {
+      if (sub(node.getAttribute('value'), scope)) node.childNodes.forEach(function (c) { proc(c, scope, out); });
+      return;
+    }
+    var el = document.createElementNS(node.namespaceURI, node.localName);
+    for (var a = 0; a < node.attributes.length; a++) {
+      var at = node.attributes[a], name = at.name, val = at.value;
+      if (name.indexOf('hint-') === 0) continue;
+      if (name === 'onclick') { el.__h = sub(val, scope); continue; }
+      el.setAttribute(name, val.indexOf('{{') > -1 ? sub(val, scope) : val);
+    }
+    if (el.__h) el.addEventListener('click', function (e) { if (this.__h) this.__h(e); });
+    node.childNodes.forEach(function (c) { proc(c, scope, el); });
+    out.appendChild(el);
+  }
+  function morph(a, b) {
+    if (a.nodeType !== b.nodeType || a.nodeName !== b.nodeName) { a.parentNode.replaceChild(b, a); return; }
+    if (a.nodeType === 3) { if (a.nodeValue !== b.nodeValue) a.nodeValue = b.nodeValue; return; }
+    if (a.nodeType !== 1) return;
+    for (var i = a.attributes.length - 1; i >= 0; i--) { var n = a.attributes[i].name; if (!b.hasAttribute(n)) a.removeAttribute(n); }
+    for (var j = 0; j < b.attributes.length; j++) { var at = b.attributes[j]; if (a.getAttribute(at.name) !== at.value) a.setAttribute(at.name, at.value); }
+    if (b.__h) { if (!a.__h) a.addEventListener('click', function (e) { if (this.__h) this.__h(e); }); a.__h = b.__h; } else { a.__h = null; }
+    var ac = Array.prototype.slice.call(a.childNodes), bc = Array.prototype.slice.call(b.childNodes);
+    for (var k = 0; k < bc.length; k++) { if (k < ac.length) morph(ac[k], bc[k]); else a.appendChild(bc[k]); }
+    for (var m = bc.length; m < ac.length; m++) a.removeChild(ac[m]);
+  }
+  function build() {
+    var vals = comp.renderVals();
+    var wrap = document.createElement('div');
+    tpl.content.childNodes.forEach(function (c) { proc(c, vals, wrap); });
+    return wrap;
+  }
+  var pending = false;
+  comp.setState = function (o) {
+    for (var k in o) comp.state[k] = o[k];
+    if (pending) return; pending = true;
+    requestAnimationFrame(function () { pending = false; morph(root, (function () { var w = build(); var r = root.cloneNode(false); while (w.firstChild) r.appendChild(w.firstChild); return r; })()); });
+  };
+  var first = build();
+  while (first.firstChild) root.appendChild(first.firstChild);
+})();
+
+</script>
+</body>
+</html>

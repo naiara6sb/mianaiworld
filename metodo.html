@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Método GYMIANAI</title>
+<meta name="description" content="MIANAI World · Naiara Saiz: Método GYMIANAI, clases privadas y retiros de yoga y pilates en Cap Cana y Costa Rica, guías MIANAI Abroad, libro Destino y PodMianai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F3EE}
+a{color:#1C1917}a:hover{color:#7D6545}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:400}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.kb{animation:kb 16s cubic-bezier(.2,.6,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.rise{animation:rise 1.4s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.3s}.d2{animation-delay:.6s}.d3{animation-delay:.9s}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq{display:flex;width:max-content;animation:mq 45s linear infinite}
+.zoom{overflow:hidden}.zoom img{transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}.zoom:hover img{transform:scale(1.06)}
+.btn{transition:background .5s,color .5s,letter-spacing .5s}.btn:hover{letter-spacing:.34em}
+.row{transition:background .5s}.row:hover{background:#FBF8F3}
+.opt{transition:background .4s,color .4s,border-color .4s}
+@media(prefers-reduced-motion:reduce){.kb,.rise,.mq{animation:none}}
+</style>
+<style>html{scroll-behavior:smooth}img{max-width:100%}</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div style="font-family: Jost, system-ui, sans-serif; font-weight: 300; color: #1C1917; background: #F7F3EE; width: 100%">
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(247,243,238,0.96); border-bottom: 1px solid #E6DED4">
+<nav style="max-width: 1320px; margin: 0 auto; padding: 20px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px">
+<a href="index.html" style="font-family: 'Cormorant Garamond', serif; font-size: 21px; letter-spacing: 0.36em; text-decoration: none">MIANAI WORLD</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 10px; font-weight: 400; letter-spacing: 0.24em; text-transform: uppercase">
+<a href="metodo.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid #B89B72">Método</a>
+<a href="clases.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid transparent">Clases privadas y retiros</a>
+<a href="libro.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid transparent">Libro y podcast</a>
+<a href="abroad.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid transparent">MIANAI Abroad</a>
+<!--LANG--><span style="display: flex; gap: 8px; align-items: center; letter-spacing: 0.2em"><span style="color: #1C1917; font-weight: 500">ES</span><span style="color: #B89B72">·</span><a href="metodo-en.html" style="text-decoration: none; color: #6B625C">EN</a></span><!--/LANG-->
+<a class="btn" href="{{linkReservar}}" style="background: #1C1917; color: #F7F3EE; text-decoration: none; padding: 12px 22px">Reservar</a>
+</div>
+</nav>
+</header>
+<!-- HERO METODO -->
+<section style="position: relative; min-height: 760px; display: flex; align-items: center; overflow: hidden; color: #F7F3EE">
+<img class="kb" src="img/playa-atardecer.jpg" alt="Atardecer en la playa" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+<div style="position: absolute; inset: 0; background: rgba(20,17,15,0.5)"></div>
+<div style="position: relative; max-width: 900px; margin: 0 auto; padding: 120px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px">
+<span class="rise" style="font-size: 10px; letter-spacing: 0.5em; text-transform: uppercase; color: #E8DCC8">Método GYMIANAI · Programa online para mujeres</span>
+<h1 class="rise d1" style="margin: 0; font-size: 60px; font-weight: 300; line-height: 1.08">Deja de repetir.<br><i>Empieza a elegir.</i></h1>
+<div class="rise d2" style="width: 48px; height: 1px; background: #CDB58E"></div>
+<p class="rise d2" style="margin: 0; font-size: 16px; line-height: 1.85; color: #EFE7DC; max-width: 600px">Un proceso de transformación para revisar tus patrones en las relaciones, el dinero, el merecimiento y el bienestar, trabajando mente, cuerpo y alma a la vez.</p>
+<div class="rise d3" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 6px">
+<a class="btn" href="{{linkMaster}}" style="background: #F7F3EE; color: #1C1917; text-decoration: none; padding: 20px 40px; font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Reservar mi plaza · 963 €</a>
+<a class="btn" href="#como" style="border: 1px solid rgba(247,243,238,0.75); color: #F7F3EE; text-decoration: none; padding: 19px 40px; font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Cómo funciona</a>
+</div>
+<span class="rise d3" style="font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: #E8DCC8">Edición 1 · 10 de enero · {{faltaEd1}} · 20 plazas</span>
+</div>
+</section>
+
+<!-- TE SUENA -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 130px 40px; display: flex; flex-wrap: wrap; gap: 72px">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 20px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #7D6545">¿Te suena?</span>
+<h2 style="margin: 0; font-size: 56px; line-height: 1.02">Sabes lo que quieres,<br><i>pero sigues repitiendo</i></h2>
+</div>
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; border-top: 1px solid #1C1917">
+<div class="row" style="display: flex; gap: 22px; padding: 26px 8px; border-bottom: 1px solid #E6DED4"><span style="color: #B89B72; font-family: 'Cormorant Garamond', serif; font-size: 22px">✦</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 26px; line-height: 1.35">Atraes una y otra vez el mismo tipo de relación, aunque te prometas que esta vez será distinto.</span></div>
+<div class="row" style="display: flex; gap: 22px; padding: 26px 8px; border-bottom: 1px solid #E6DED4"><span style="color: #B89B72; font-family: 'Cormorant Garamond', serif; font-size: 22px">✦</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 26px; line-height: 1.35">Sientes que el dinero se te escapa o que, en el fondo, no mereces más.</span></div>
+<div class="row" style="display: flex; gap: 22px; padding: 26px 8px; border-bottom: 1px solid #E6DED4"><span style="color: #B89B72; font-family: 'Cormorant Garamond', serif; font-size: 22px">✦</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 26px; line-height: 1.35">Te cuesta poner límites y decir que no sin sentir culpa.</span></div>
+<div class="row" style="display: flex; gap: 22px; padding: 26px 8px; border-bottom: 1px solid #E6DED4"><span style="color: #B89B72; font-family: 'Cormorant Garamond', serif; font-size: 22px">✦</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 26px; line-height: 1.35">Cuidas de todo el mundo y te dejas a ti para el final.</span></div>
+<p style="margin: 22px 0 0; font-size: 16px; line-height: 1.85; color: #4A433F">No es mala suerte. Son patrones, y los patrones se pueden cambiar. Para eso nace el Método GYMIANAI.</p>
+</div>
+</section>
+
+<!-- QUE TRABAJAMOS -->
+<section style="background: #FFFFFF; border-top: 1px solid #E6DED4; border-bottom: 1px solid #E6DED4">
+<div style="max-width: 1240px; margin: 0 auto; padding: 120px 40px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #7D6545">Qué trabajamos</span>
+<h2 style="margin: 0; font-size: 56px; line-height: 1.02">Cuatro áreas, <i>una misma raíz</i></h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0; border-top: 1px solid #1C1917">
+<div style="padding: 36px 28px 8px 0; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 20px; color: #7D6545">01</span><h3 style="margin: 0; font-size: 34px">Relaciones</h3><p style="margin: 0; font-size: 15px; line-height: 1.75; color: #4A433F">Por qué eliges a quien eliges y cómo dejar de repetir.</p></div>
+<div style="padding: 36px 28px 8px 0; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 20px; color: #7D6545">02</span><h3 style="margin: 0; font-size: 34px">Dinero</h3><p style="margin: 0; font-size: 15px; line-height: 1.75; color: #4A433F">Tus creencias sobre ganar, gastar y recibir.</p></div>
+<div style="padding: 36px 28px 8px 0; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 20px; color: #7D6545">03</span><h3 style="margin: 0; font-size: 34px">Merecimiento</h3><p style="margin: 0; font-size: 15px; line-height: 1.75; color: #4A433F">Lo que crees que mereces y cómo ampliarlo.</p></div>
+<div style="padding: 36px 28px 8px 0; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 20px; color: #7D6545">04</span><h3 style="margin: 0; font-size: 34px">Bienestar</h3><p style="margin: 0; font-size: 15px; line-height: 1.75; color: #4A433F">Tu cuerpo y tu energía como base de todo lo demás.</p></div>
+</div>
+</div>
+</section>
+
+<!-- FASES -->
+<section id="como" style="background: #1C1917; color: #F7F3EE">
+<div style="max-width: 1240px; margin: 0 auto; padding: 130px 40px; display: flex; flex-direction: column; gap: 60px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #CDB58E">Cómo funciona</span>
+<h2 style="margin: 0; font-size: 60px; line-height: 1.0">Tres fases</h2>
+</div>
+<p style="flex: 0 1 460px; margin: 0; font-size: 15px; line-height: 1.85; color: #CFC6BE">Un trabajo práctico, no una solución rápida. Aquí se trabaja: hay ejercicios, preguntas y práctica diaria.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); border-top: 1px solid #4A433F">
+<div style="padding: 36px 32px 8px 0; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: #CDB58E">I.</span><h3 style="margin: 0; font-size: 38px">Descubrir</h3><p style="margin: 0; font-size: 15px; line-height: 1.8; color: #CFC6BE">Identificas tus patrones, creencias, heridas y bloqueos. Entiendes por qué se repite lo que se repite.</p></div>
+<div style="padding: 36px 32px 8px 0; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: #CDB58E">II.</span><h3 style="margin: 0; font-size: 38px">Reconstruir</h3><p style="margin: 0; font-size: 15px; line-height: 1.8; color: #CFC6BE">Reprogramas tus límites, tu identidad, tus hábitos y tus decisiones, con ejercicios y práctica diaria.</p></div>
+<div style="padding: 36px 32px 8px 0; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: #CDB58E">III.</span><h3 style="margin: 0; font-size: 38px">Expandir</h3><p style="margin: 0; font-size: 15px; line-height: 1.8; color: #CFC6BE">Empiezas a vivir desde la identidad que tú has elegido: en tus relaciones, con el dinero y contigo misma.</p></div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: #4A433F; border: 1px solid #4A433F">
+<div style="background: #1C1917; padding: 28px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #A89F97">Formato</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 30px">Online</span></div>
+<div style="background: #1C1917; padding: 28px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #A89F97">Duración</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 30px">20 días</span></div>
+<div style="background: #1C1917; padding: 28px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #A89F97">Ritmo</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 30px">Práctica diaria</span></div>
+<div style="background: #1C1917; padding: 28px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #A89F97">Grupo</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 30px">20 mujeres</span></div>
+</div>
+</div>
+</section>
+
+<!-- QUIEN -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 130px 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 80px">
+<div class="zoom" style="flex: 0 1 420px; height: 520px"><img src="img/villa-interior.jpg" alt="Naiara trabajando desde una villa" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #7D6545">Quién te acompaña</span>
+<h2 style="margin: 0; font-size: 54px; line-height: 1.02">Naiara Saiz</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #4A433F">Coach de fitness y life coach, profesora de yoga y pilates y graduada en Recursos Humanos. Autora de <i>Destino</i>, un libro sobre las creencias limitantes y la búsqueda de la felicidad dentro de una misma. El Método GYMIANAI reúne todo lo que he vivido y aprendido acompañando a mujeres en su transformación.</p>
+</div>
+</section>
+
+<!-- EDICIONES E INVERSION -->
+<section style="background: #EDE5DA">
+<div style="max-width: 1240px; margin: 0 auto; padding: 120px 40px; display: flex; flex-wrap: wrap; gap: 56px; align-items: stretch">
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 28px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #7D6545">Próximas ediciones</span>
+<h2 style="margin: 0; font-size: 54px; line-height: 1.02">Elige tu <i>edición</i></h2>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #1C1917">
+<sc-for list="{{ediciones}}" as="e" hint-placeholder-count="3">
+<div class="row" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 16px; padding: 24px 8px; border-bottom: 1px solid #D9CCBF">
+<span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #7D6545; width: 110px">{{e.nombre}}</span>
+<span style="flex: 1; font-family: 'Cormorant Garamond', serif; font-size: 30px">{{e.fechas}}</span>
+<span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #6B625C">{{e.nota}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+<div style="flex: 0 1 420px; background: #1C1917; color: #F7F3EE; padding: 52px 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 22px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #CDB58E">Inversión</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 72px; font-weight: 300; line-height: 1">963 €</span>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #4A433F">
+<div style="display: flex; gap: 12px; padding: 13px 0; border-bottom: 1px solid #4A433F; font-size: 14px; color: #CFC6BE"><span style="color: #CDB58E">✦</span><span>Las tres fases: Descubrir, Reconstruir, Expandir</span></div>
+<div style="display: flex; gap: 12px; padding: 13px 0; border-bottom: 1px solid #4A433F; font-size: 14px; color: #CFC6BE"><span style="color: #CDB58E">✦</span><span>Ejercicios, preguntas y práctica diaria</span></div>
+<div style="display: flex; gap: 12px; padding: 13px 0; border-bottom: 1px solid #4A433F; font-size: 14px; color: #CFC6BE"><span style="color: #CDB58E">✦</span><span>Mente, cuerpo y alma trabajados a la vez</span></div>
+<div style="display: flex; gap: 12px; padding: 13px 0; border-bottom: 1px solid #4A433F; font-size: 14px; color: #CFC6BE"><span style="color: #CDB58E">✦</span><span>Grupo reducido de 20 mujeres</span></div>
+</div>
+<a class="btn" href="{{linkMaster}}" style="background: #F7F3EE; color: #1C1917; text-decoration: none; padding: 20px 40px; font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase; text-align: center">Reservar mi plaza</a>
+<span style="font-size: 12px; color: #A89F97; text-align: center">Pago seguro a través de Gumroad</span>
+</div>
+</div>
+</section>
+
+<!-- CURSO -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 110px 40px 0">
+<a href="{{linkCurso}}" style="text-decoration: none; color: #1C1917; border: 1px solid #1C1917; padding: 44px 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px">
+<span style="display: flex; flex-direction: column; gap: 10px; flex: 1 1 480px">
+<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">También te puede interesar · Curso</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1.1">Deja de atraer parejas narcisistas</span>
+<span style="font-size: 15px; line-height: 1.75; color: #4A433F">Entiende por qué se repite, detecta las señales a tiempo, reconstruye tu autoestima y aprende a amar bonito. Ebook con teoría y ejercicios prácticos.</span>
+</span>
+<span style="display: flex; align-items: center; gap: 22px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 30px">36 USD</span><span class="btn" style="background: #1C1917; color: #F7F3EE; padding: 16px 30px; font-size: 10px; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase">Ver el curso</span></span>
+</a>
+</section>
+
+<!-- FAQ -->
+<section style="max-width: 940px; margin: 0 auto; padding: 130px 40px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #7D6545">Preguntas frecuentes</span>
+<h2 style="margin: 0; font-size: 54px; line-height: 1.02">Antes de <i>empezar</i></h2>
+</div>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #1C1917">
+<sc-for list="{{faqs}}" as="q" hint-placeholder-count="5">
+<div style="border-bottom: 1px solid #E6DED4">
+<button onClick="{{q.toggle}}" style="width: 100%; min-height: 44px; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 26px 4px; background: transparent; border: 0; cursor: pointer; text-align: left; font-family: 'Cormorant Garamond', serif; font-size: 26px; color: #1C1917">{{q.p}}<span style="font-family: Jost, sans-serif; font-size: 20px; color: #7D6545">{{q.icon}}</span></button>
+<sc-if value="{{q.open}}" hint-placeholder-val="{{ false }}"><p style="margin: 0; padding: 0 4px 28px; font-size: 16px; line-height: 1.85; color: #4A433F; max-width: 720px">{{q.r}}</p></sc-if>
+</div>
+</sc-for>
+</div>
+</section>
+
+<!-- CTA METODO -->
+<section style="position: relative; overflow: hidden">
+<img src="img/terraza-atardecer.jpg" alt="Atardecer desde una terraza" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; inset: 0; background: rgba(20,17,15,0.55)"></div>
+<div style="position: relative; max-width: 900px; margin: 0 auto; padding: 150px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 26px; color: #F7F3EE">
+<span style="font-size: 10px; letter-spacing: 0.5em; text-transform: uppercase; color: #E8DCC8">Edición 1 · {{faltaEd1}}</span>
+<h2 style="margin: 0; font-size: 66px; font-weight: 300; line-height: 1.02">Tu nueva identidad<br><i>empieza aquí</i></h2>
+<a class="btn" href="{{linkMaster}}" style="background: #F7F3EE; color: #1C1917; text-decoration: none; padding: 20px 40px; font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Reservar mi plaza · 963 €</a>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #1C1917; color: #CFC6BE">
+<div style="max-width: 1320px; margin: 0 auto; padding: 72px 40px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; font-size: 14px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 24px; letter-spacing: 0.34em; color: #F7F3EE">MIANAI WORLD</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px">Mente, cuerpo y alma.</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 10px; font-weight: 400; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">Instagram</span>
+<a href="https://instagram.com/gymianai" style="color: #CFC6BE; text-decoration: none">@gymianai</a>
+<a href="https://instagram.com/mianai_world" style="color: #CFC6BE; text-decoration: none">@mianai_world</a>
+<a href="https://instagram.com/podmianai" style="color: #CFC6BE; text-decoration: none">@podmianai</a>
+<a href="https://instagram.com/naiara_saiz_" style="color: #CFC6BE; text-decoration: none">@naiara_saiz_</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 10px; font-weight: 400; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">TikTok</span>
+<a href="https://tiktok.com/@gymianai" style="color: #CFC6BE; text-decoration: none">@gymianai</a>
+<a href="https://tiktok.com/@mianaiabroad" style="color: #CFC6BE; text-decoration: none">@mianaiabroad</a>
+<a href="https://tiktok.com/@naiara_saiz" style="color: #CFC6BE; text-decoration: none">@naiara_saiz</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 10px; font-weight: 400; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">Contacto y reservas</span>
+<a href="mailto:info@gymianai.com" style="color: #F7F3EE; text-decoration: none; font-family: 'Cormorant Garamond', serif; font-size: 20px">info@gymianai.com</a>
+<a href="mailto:info@gymianai.com?subject=Reserva%20clase%20privada" style="color: #CFC6BE; text-decoration: none">Reservar clase privada</a>
+<a href="https://tally.so/r/o9MazV" style="color: #CFC6BE; text-decoration: none">Solicitar plaza en un retiro</a>
+<a href="metodo.html" style="color: #CFC6BE; text-decoration: none">Método GYMIANAI</a>
+<a href="mailto:info@gymianai.com?subject=Inversi%C3%B3n%20en%20MIANAI" style="color: #CDB58E; text-decoration: none">Invertir en MIANAI</a>
+</div>
+</div>
+</footer>
+
+</div>
+</template>
+<script>
+class DCLogic { constructor() { this.state = {}; } }
+class Component extends DCLogic {
+renderVals() {
+const p = this.props;
+const st = this.state || {};
+const hoy = new Date();
+const faltan = (iso) => { const d = Math.ceil((new Date(iso + 'T00:00:00') - hoy) / 86400000); return d > 1 ? 'Faltan ' + d + ' días' : d === 1 ? 'Mañana' : d === 0 ? 'Hoy' : 'En curso'; };
+const ediciones = [
+{ nombre: 'Edición 1', fechas: '10 – 29 enero 2027', nota: faltan('2027-01-10') },
+{ nombre: 'Edición 2', fechas: '20 feb – 11 mar 2027', nota: 'Se abre al llenarse la 1' },
+{ nombre: 'Edición 3', fechas: '22 mar – 10 abr 2027', nota: 'Se abre al llenarse la 2' }
+];
+const fq = [
+['¿Para quién es el Método GYMIANAI?', 'Para mujeres que sienten que repiten patrones en sus relaciones, con el dinero, con lo que creen merecer o con su bienestar, y que quieren cambiarlo de verdad.'],
+['¿Es una solución rápida?', 'No. Es un trabajo práctico: hay ejercicios, preguntas y práctica diaria. Es un punto de partida que requiere tu compromiso.'],
+['¿Sustituye a un psicólogo o a un médico?', 'No. El método no sustituye a un psicólogo, a un médico ni a ningún otro profesional de la salud, y no garantiza resultados concretos.'],
+['¿Cuándo empieza y cuántas plazas hay?', 'La Edición 1 va del 10 al 29 de enero de 2027, con 20 plazas. Las siguientes ediciones se abren cuando se llena la anterior.'],
+['¿Cómo se paga?', 'El pago se hace de forma segura a través de Gumroad, en el botón Reservar mi plaza.']
+];
+const openQ = st.q === undefined ? 0 : st.q;
+const faqs = fq.map(([pp, r], i) => ({ p: pp, r, open: openQ === i, icon: openQ === i ? '−' : '+', toggle: () => this.setState({ q: openQ === i ? -1 : i }) }));
+
+return {
+ediciones, faqs,
+faltaEd1: faltan('2027-01-10').toLowerCase(),
+linkReservar: p.linkReservar ?? 'mailto:info@gymianai.com?subject=Reserva%20GYMIANAI',
+linkEmail: p.linkEmail ?? 'mailto:info@gymianai.com',
+linkMaster: p.linkMaster ?? 'https://naiarafit.gumroad.com/l/owvyge',
+linkCurso: p.linkCurso ?? 'https://naiarafit.gumroad.com/l/zyzram',
+linkLibro: p.linkLibro ?? 'https://naiarafit.gumroad.com/l/kcaghn',
+linkGuia1: p.linkGuia1 ?? 'https://2928050002796.gumroad.com/l/xrlwfa',
+linkGuia2: p.linkGuia2 ?? 'https://2928050002796.gumroad.com/l/bzztka',
+linkRetiros: p.linkRetiros ?? 'https://tally.so/r/o9MazV',
+linkSpotify: p.linkSpotify ?? 'https://open.spotify.com/show/295Kn05jdA35t4zAADjrcH',
+linkYoutube: p.linkYoutube ?? 'https://www.youtube.com/@GYMIANAI',
+linkTiktokAbroad: p.linkTiktokAbroad ?? 'https://tiktok.com/@mianaiabroad'
+};
+}
+}
+
+const comp = new Component();
+comp.props = {"linkReservar": "mailto:info@gymianai.com?subject=Reserva%20GYMIANAI", "linkEmail": "mailto:info@gymianai.com", "linkMaster": "https://naiarafit.gumroad.com/l/owvyge", "linkCurso": "https://naiarafit.gumroad.com/l/zyzram", "linkLibro": "https://naiarafit.gumroad.com/l/kcaghn", "linkGuia1": "https://2928050002796.gumroad.com/l/xrlwfa", "linkGuia2": "https://2928050002796.gumroad.com/l/bzztka", "linkRetiros": "https://tally.so/r/o9MazV", "linkSpotify": "https://open.spotify.com/show/295Kn05jdA35t4zAADjrcH", "linkYoutube": "https://www.youtube.com/@GYMIANAI", "linkTiktokAbroad": "https://tiktok.com/@mianaiabroad"};
+(function () {
+  var tpl = document.getElementById('tpl');
+  var root = document.getElementById('app');
+  var HOLE = /\{\{\s*([\w.$]+)\s*\}\}/g;
+  function look(path, scope) {
+    if (path === 'true') return true;
+    if (path === 'false') return false;
+    var parts = path.split('.'), cur = scope;
+    for (var i = 0; i < parts.length; i++) { if (cur == null) return undefined; cur = cur[parts[i]]; }
+    return cur;
+  }
+  function sub(str, scope) {
+    var whole = str.match(/^\{\{\s*([\w.$]+)\s*\}\}$/);
+    if (whole) return look(whole[1], scope);
+    return str.replace(HOLE, function (_, p) { var v = look(p, scope); return v == null ? '' : v; });
+  }
+  function proc(node, scope, out) {
+    if (node.nodeType === 3) {
+      var t = node.nodeValue;
+      out.appendChild(document.createTextNode(t.indexOf('{{') > -1 ? String(sub(t, scope) == null ? '' : sub(t, scope)) : t));
+      return;
+    }
+    if (node.nodeType !== 1) return;
+    var tag = node.tagName.toLowerCase();
+    if (tag === 'sc-for') {
+      var list = sub(node.getAttribute('list'), scope) || [];
+      var as = node.getAttribute('as');
+      for (var i = 0; i < list.length; i++) {
+        var s2 = Object.create(scope); s2[as] = list[i]; s2.$index = i;
+        node.childNodes.forEach(function (c) { proc(c, s2, out); });
+      }
+      return;
+    }
+    if (tag === 'sc-if') {
+      if (sub(node.getAttribute('value'), scope)) node.childNodes.forEach(function (c) { proc(c, scope, out); });
+      return;
+    }
+    var el = document.createElementNS(node.namespaceURI, node.localName);
+    for (var a = 0; a < node.attributes.length; a++) {
+      var at = node.attributes[a], name = at.name, val = at.value;
+      if (name.indexOf('hint-') === 0) continue;
+      if (name === 'onclick') { el.__h = sub(val, scope); continue; }
+      el.setAttribute(name, val.indexOf('{{') > -1 ? sub(val, scope) : val);
+    }
+    if (el.__h) el.addEventListener('click', function (e) { if (this.__h) this.__h(e); });
+    node.childNodes.forEach(function (c) { proc(c, scope, el); });
+    out.appendChild(el);
+  }
+  function morph(a, b) {
+    if (a.nodeType !== b.nodeType || a.nodeName !== b.nodeName) { a.parentNode.replaceChild(b, a); return; }
+    if (a.nodeType === 3) { if (a.nodeValue !== b.nodeValue) a.nodeValue = b.nodeValue; return; }
+    if (a.nodeType !== 1) return;
+    for (var i = a.attributes.length - 1; i >= 0; i--) { var n = a.attributes[i].name; if (!b.hasAttribute(n)) a.removeAttribute(n); }
+    for (var j = 0; j < b.attributes.length; j++) { var at = b.attributes[j]; if (a.getAttribute(at.name) !== at.value) a.setAttribute(at.name, at.value); }
+    if (b.__h) { if (!a.__h) a.addEventListener('click', function (e) { if (this.__h) this.__h(e); }); a.__h = b.__h; } else { a.__h = null; }
+    var ac = Array.prototype.slice.call(a.childNodes), bc = Array.prototype.slice.call(b.childNodes);
+    for (var k = 0; k < bc.length; k++) { if (k < ac.length) morph(ac[k], bc[k]); else a.appendChild(bc[k]); }
+    for (var m = bc.length; m < ac.length; m++) a.removeChild(ac[m]);
+  }
+  function build() {
+    var vals = comp.renderVals();
+    var wrap = document.createElement('div');
+    tpl.content.childNodes.forEach(function (c) { proc(c, vals, wrap); });
+    return wrap;
+  }
+  var pending = false;
+  comp.setState = function (o) {
+    for (var k in o) comp.state[k] = o[k];
+    if (pending) return; pending = true;
+    requestAnimationFrame(function () { pending = false; morph(root, (function () { var w = build(); var r = root.cloneNode(false); while (w.firstChild) r.appendChild(w.firstChild); return r; })()); });
+  };
+  var first = build();
+  while (first.firstChild) root.appendChild(first.firstChild);
+})();
+
+</script>
+</body>
+</html>

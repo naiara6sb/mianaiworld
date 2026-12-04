@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIANAI Abroad</title>
+<meta name="description" content="MIANAI World · Naiara Saiz: Método GYMIANAI, clases privadas y retiros de yoga y pilates en Cap Cana y Costa Rica, guías MIANAI Abroad, libro Destino y PodMianai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F3EE}
+a{color:#1C1917}a:hover{color:#7D6545}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:400}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.kb{animation:kb 16s cubic-bezier(.2,.6,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.rise{animation:rise 1.4s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.3s}.d2{animation-delay:.6s}.d3{animation-delay:.9s}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq{display:flex;width:max-content;animation:mq 45s linear infinite}
+.zoom{overflow:hidden}.zoom img{transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}.zoom:hover img{transform:scale(1.06)}
+.btn{transition:background .5s,color .5s,letter-spacing .5s}.btn:hover{letter-spacing:.34em}
+.row{transition:background .5s}.row:hover{background:#FBF8F3}
+.opt{transition:background .4s,color .4s,border-color .4s}
+@media(prefers-reduced-motion:reduce){.kb,.rise,.mq{animation:none}}
+</style>
+<style>html{scroll-behavior:smooth}img{max-width:100%}</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div style="font-family: Jost, system-ui, sans-serif; font-weight: 300; color: #1C1917; background: #F7F3EE; width: 100%">
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(247,243,238,0.96); border-bottom: 1px solid #E6DED4">
+<nav style="max-width: 1320px; margin: 0 auto; padding: 20px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px">
+<a href="index-en.html" style="font-family: 'Cormorant Garamond', serif; font-size: 21px; letter-spacing: 0.36em; text-decoration: none">MIANAI WORLD</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 10px; font-weight: 400; letter-spacing: 0.24em; text-transform: uppercase">
+<a href="metodo-en.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid transparent">Method</a>
+<a href="clases-en.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid transparent">Private classes & retreats</a>
+<a href="libro-en.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid transparent">Book & podcast</a>
+<a href="abroad-en.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid #B89B72">MIANAI Abroad</a>
+<!--LANG--><span style="display: flex; gap: 8px; align-items: center; letter-spacing: 0.2em"><a href="abroad.html" style="text-decoration: none; color: #6B625C">ES</a><span style="color: #B89B72">·</span><span style="color: #1C1917; font-weight: 500">EN</span></span><!--/LANG-->
+<a class="btn" href="{{linkReservar}}" style="background: #1C1917; color: #F7F3EE; text-decoration: none; padding: 12px 22px">Book now</a>
+</div>
+</nav>
+</header>
+<section style="position: relative; min-height: 600px; display: flex; align-items: flex-end; overflow: hidden; color: #F7F3EE">
+<img class="kb" src="img/holanda.jpg" alt="Bicycles by a canal in the Netherlands" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%">
+<div style="position: absolute; inset: 0; background: rgba(20,17,15,0.45)"></div>
+<div style="position: relative; max-width: 1320px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 120px 40px 80px; display: flex; flex-direction: column; gap: 20px">
+<span class="rise" style="font-size: 10px; font-weight: 400; letter-spacing: 0.5em; text-transform: uppercase; color: #E8DCC8">MIANAI Abroad · For European passport holders</span>
+<h1 class="rise d1" style="margin: 0; font-size: 58px; font-weight: 300; line-height: 1.05; letter-spacing: 0.02em; max-width: 900px">Work in Europe, <i>with real information</i></h1>
+<p class="rise d2" style="margin: 0; font-size: 16px; line-height: 1.8; color: #EFE7DC; max-width: 600px">Guides to working and living in the Netherlands and Switzerland, created by an HR specialist who has vetted more than 100 agencies.</p>
+</div>
+</section>
+<!-- MIANAI ABROAD -->
+<section id="abroad" style="max-width: 1240px; margin: 0 auto; padding: 140px 40px; display: flex; flex-direction: column; gap: 64px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 18px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #7D6545">MIANAI Abroad · For European passport holders</span>
+<h2 style="margin: 0; font-size: 64px; line-height: 1.0">Work in Europe,<br><i>with real information</i></h2>
+</div>
+<div style="flex: 1 1 400px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #4A433F">I am a Human Resources graduate with more than 5 years managing people and working with more than 100 recruitment agencies. I have vetted them one by one and put everything you need to work and live in the Netherlands or Switzerland into two guides: jobs, accommodation and health insurance.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; padding-top: 16px; border-top: 1px solid #E6DED4">
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 38px">+100</span><span style="font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: #6B625C">Agencies vetted</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 38px">+200</span><span style="font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: #6B625C">People guided</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 38px">5+ years</span><span style="font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: #6B625C">In HR</span></div>
+</div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 26px">
+<div class="zoom" style="height: 440px"><img src="img/holanda.jpg" alt="Bicycles and flowers by a canal in the Netherlands" style="width: 100%; height: 100%; object-fit: cover; object-position: center 60%; display: block"></div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">2026 guide · 33 pages · In Spanish</span>
+<h3 style="margin: 0; font-size: 42px">Netherlands</h3>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 15px; line-height: 1.5; color: #4A433F; border-top: 1px solid #E6DED4"><li style="display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid #E6DED4"><span style="color: #B89B72">✦</span><span>Verified hospitality, cleaning and logistics agencies, with our honest opinion of each</span></li><li style="display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid #E6DED4"><span style="color: #B89B72">✦</span><span>Minimum wage, contracts, accommodation and health insurance updated for 2026</span></li><li style="display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid #E6DED4"><span style="color: #B89B72">✦</span><span>CV, interviews and an English email template to contact agencies</span></li><li style="display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid #E6DED4"><span style="color: #B89B72">✦</span><span>BSN, transport, employment rights and a pre-departure checklist</span></li></ul>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 30px">27 €</span>
+<a class="btn" href="{{linkGuia1}}" style="background: #1C1917; color: #F7F3EE; text-decoration: none; padding: 16px 30px; font-size: 10px; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase">Buy the guide</a>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 26px">
+<div class="zoom" style="height: 440px"><img src="img/suiza.jpg" alt="Swiss Alps with the Swiss flag" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%; display: block"></div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">2026 guide · 31 pages · In Spanish</span>
+<h3 style="margin: 0; font-size: 42px">Switzerland</h3>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 15px; line-height: 1.5; color: #4A433F; border-top: 1px solid #E6DED4"><li style="display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid #E6DED4"><span style="color: #B89B72">✦</span><span>Verified employers: Zermatt Hospitality Group, Andermatt Swiss Alps and Swiss Deluxe Hotels</span></li><li style="display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid #E6DED4"><span style="color: #B89B72">✦</span><span>2026 L-GAV salaries, winter and summer seasons, and accommodation</span></li><li style="display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid #E6DED4"><span style="color: #B89B72">✦</span><span>The ideal candidate, CV, interviews and an English email template</span></li><li style="display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid #E6DED4"><span style="color: #B89B72">✦</span><span>L and B permits, municipal registration, LAMal insurance and a checklist</span></li></ul>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 30px">27 €</span>
+<a class="btn" href="{{linkGuia2}}" style="background: #1C1917; color: #F7F3EE; text-decoration: none; padding: 16px 30px; font-size: 10px; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase">Buy the guide</a>
+</div>
+</div>
+</div>
+</div>
+<div style="border-top: 1px solid #1C1917; padding-top: 56px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #7D6545">What they say</span>
+<h3 style="margin: 0; font-size: 46px; line-height: 1.05">Already working in the <i>Netherlands</i></h3>
+</div>
+<div style="display: flex; gap: 10px">
+<button onClick="{{prevT}}" aria-label="Testimonio anterior" style="width: 52px; height: 52px; border: 1px solid #1C1917; background: transparent; cursor: pointer; font-size: 18px; color: #1C1917">←</button>
+<button onClick="{{nextT}}" aria-label="Testimonio siguiente" style="width: 52px; height: 52px; border: 1px solid #1C1917; background: #1C1917; cursor: pointer; font-size: 18px; color: #F7F3EE">→</button>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: stretch">
+<div style="flex: 1 1 560px; min-width: 0; background: #FFFFFF; padding: 56px 56px 48px; display: flex; flex-direction: column; gap: 28px; min-height: 340px; box-sizing: border-box">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 90px; line-height: 0.5; color: #CDB58E">“</span>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 300; line-height: 1.35">{{tq.texto}}</p>
+<div style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap">
+<span style="font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase; color: #7D6545">{{tq.autor}}</span>
+<span style="font-size: 12px; letter-spacing: 0.2em; color: #6B625C">{{tq.pos}}</span>
+</div>
+</div>
+<div style="flex: 0 1 360px; background: #1C1917; color: #F7F3EE; padding: 44px 40px; display: flex; flex-direction: column; gap: 18px; box-sizing: border-box">
+<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">From the Netherlands · hotel waiter</span>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #4A433F">
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid #4A433F"><span style="font-size: 14px; color: #CFC6BE">Base salary</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px">2.250 €</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid #4A433F"><span style="font-size: 14px; color: #CFC6BE">5★ hotel room, meals included</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px">€45/week</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid #4A433F"><span style="font-size: 14px; color: #CFC6BE">Schedule</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 22px">Mon–Fri · 9am–5pm</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid #4A433F"><span style="font-size: 14px; color: #CFC6BE">Monthly savings</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px">2.000 €</span></div>
+</div>
+<span style="font-size: 13px; line-height: 1.6; color: #CFC6BE">What one of our candidates told us from the Netherlands.</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #1C1917; color: #CFC6BE">
+<div style="max-width: 1320px; margin: 0 auto; padding: 72px 40px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; font-size: 14px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 24px; letter-spacing: 0.34em; color: #F7F3EE">MIANAI WORLD</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px">Mind, body and soul.</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 10px; font-weight: 400; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">Instagram</span>
+<a href="https://instagram.com/gymianai" style="color: #CFC6BE; text-decoration: none">@gymianai</a>
+<a href="https://instagram.com/mianai_world" style="color: #CFC6BE; text-decoration: none">@mianai_world</a>
+<a href="https://instagram.com/podmianai" style="color: #CFC6BE; text-decoration: none">@podmianai</a>
+<a href="https://instagram.com/naiara_saiz_" style="color: #CFC6BE; text-decoration: none">@naiara_saiz_</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 10px; font-weight: 400; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">TikTok</span>
+<a href="https://tiktok.com/@gymianai" style="color: #CFC6BE; text-decoration: none">@gymianai</a>
+<a href="https://tiktok.com/@mianaiabroad" style="color: #CFC6BE; text-decoration: none">@mianaiabroad</a>
+<a href="https://tiktok.com/@naiara_saiz" style="color: #CFC6BE; text-decoration: none">@naiara_saiz</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 10px; font-weight: 400; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">Contact & bookings</span>
+<a href="mailto:info@gymianai.com" style="color: #F7F3EE; text-decoration: none; font-family: 'Cormorant Garamond', serif; font-size: 20px">info@gymianai.com</a>
+<a href="mailto:info@gymianai.com?subject=Reserva%20clase%20privada" style="color: #CFC6BE; text-decoration: none">Book a private class</a>
+<a href="https://tally.so/r/o9MazV" style="color: #CFC6BE; text-decoration: none">Apply for a retreat</a>
+<a href="metodo-en.html" style="color: #CFC6BE; text-decoration: none">GYMIANAI Method</a>
+<a href="mailto:info@gymianai.com?subject=Inversi%C3%B3n%20en%20MIANAI" style="color: #CDB58E; text-decoration: none">Invest in MIANAI</a>
+</div>
+</div>
+</footer>
+
+</div>
+</template>
+<script>
+class DCLogic { constructor() { this.state = {}; } }
+class Component extends DCLogic {
+renderVals() {
+const p = this.props;
+const st = this.state || {};
+const hoy = new Date();
+const faltan = (iso) => { const d = Math.ceil((new Date(iso + 'T00:00:00') - hoy) / 86400000); return d > 1 ? '' + d + ' days to go' : d === 1 ? 'Tomorrow' : d === 0 ? 'Today' : 'Under way'; };
+const tests = [
+{ texto: 'I have been living in the Netherlands for 3 months and came here to live a dream thanks to her help. She prepares you for every interview and you can always count on her support throughout the process.', autor: 'Candidate · Netherlands · ★★★★★' },
+{ texto: 'Today was my second day at work and it went great: the people are lovely and the owners are wonderful.', autor: 'Candidate · Netherlands' },
+{ texto: 'You are an angel who appeared on my path. So, so happy with everything.', autor: 'Candidate · Netherlands' },
+{ texto: 'I’m doing well, working here in Rotterdam.', autor: 'M. · One year later, in the Netherlands' },
+{ texto: 'So far I’m super happy, so once again: thank you!', autor: 'Candidate · Netherlands' }
+];
+const ti = (st.t || 0) % tests.length;
+const tq = { ...tests[ti], pos: String(ti + 1).padStart(2, '0') + ' / ' + String(tests.length).padStart(2, '0') };
+const prevT = () => this.setState({ t: (ti - 1 + tests.length) % tests.length });
+const nextT = () => this.setState({ t: (ti + 1) % tests.length });
+
+return {
+tq, prevT, nextT,
+linkReservar: p.linkReservar ?? 'mailto:info@gymianai.com?subject=Reserva%20GYMIANAI',
+linkEmail: p.linkEmail ?? 'mailto:info@gymianai.com',
+linkMaster: p.linkMaster ?? 'https://naiarafit.gumroad.com/l/owvyge',
+linkCurso: p.linkCurso ?? 'https://naiarafit.gumroad.com/l/zyzram',
+linkLibro: p.linkLibro ?? 'https://naiarafit.gumroad.com/l/kcaghn',
+linkGuia1: p.linkGuia1 ?? 'https://2928050002796.gumroad.com/l/xrlwfa',
+linkGuia2: p.linkGuia2 ?? 'https://2928050002796.gumroad.com/l/bzztka',
+linkRetiros: p.linkRetiros ?? 'https://tally.so/r/o9MazV',
+linkSpotify: p.linkSpotify ?? 'https://open.spotify.com/show/295Kn05jdA35t4zAADjrcH',
+linkYoutube: p.linkYoutube ?? 'https://www.youtube.com/@GYMIANAI',
+linkTiktokAbroad: p.linkTiktokAbroad ?? 'https://tiktok.com/@mianaiabroad'
+};
+}
+}
+
+const comp = new Component();
+comp.props = {"linkReservar": "mailto:info@gymianai.com?subject=Reserva%20GYMIANAI", "linkEmail": "mailto:info@gymianai.com", "linkMaster": "https://naiarafit.gumroad.com/l/owvyge", "linkCurso": "https://naiarafit.gumroad.com/l/zyzram", "linkLibro": "https://naiarafit.gumroad.com/l/kcaghn", "linkGuia1": "https://2928050002796.gumroad.com/l/xrlwfa", "linkGuia2": "https://2928050002796.gumroad.com/l/bzztka", "linkRetiros": "https://tally.so/r/o9MazV", "linkSpotify": "https://open.spotify.com/show/295Kn05jdA35t4zAADjrcH", "linkYoutube": "https://www.youtube.com/@GYMIANAI", "linkTiktokAbroad": "https://tiktok.com/@mianaiabroad"};
+(function () {
+  var tpl = document.getElementById('tpl');
+  var root = document.getElementById('app');
+  var HOLE = /\{\{\s*([\w.$]+)\s*\}\}/g;
+  function look(path, scope) {
+    if (path === 'true') return true;
+    if (path === 'false') return false;
+    var parts = path.split('.'), cur = scope;
+    for (var i = 0; i < parts.length; i++) { if (cur == null) return undefined; cur = cur[parts[i]]; }
+    return cur;
+  }
+  function sub(str, scope) {
+    var whole = str.match(/^\{\{\s*([\w.$]+)\s*\}\}$/);
+    if (whole) return look(whole[1], scope);
+    return str.replace(HOLE, function (_, p) { var v = look(p, scope); return v == null ? '' : v; });
+  }
+  function proc(node, scope, out) {
+    if (node.nodeType === 3) {
+      var t = node.nodeValue;
+      out.appendChild(document.createTextNode(t.indexOf('{{') > -1 ? String(sub(t, scope) == null ? '' : sub(t, scope)) : t));
+      return;
+    }
+    if (node.nodeType !== 1) return;
+    var tag = node.tagName.toLowerCase();
+    if (tag === 'sc-for') {
+      var list = sub(node.getAttribute('list'), scope) || [];
+      var as = node.getAttribute('as');
+      for (var i = 0; i < list.length; i++) {
+        var s2 = Object.create(scope); s2[as] = list[i]; s2.$index = i;
+        node.childNodes.forEach(function (c) { proc(c, s2, out); });
+      }
+      return;
+    }
+    if (tag === 'sc-if') {
+      if (sub(node.getAttribute('value'), scope)) node.childNodes.forEach(function (c) { proc(c, scope, out); });
+      return;
+    }
+    var el = document.createElementNS(node.namespaceURI, node.localName);
+    for (var a = 0; a < node.attributes.length; a++) {
+      var at = node.attributes[a], name = at.name, val = at.value;
+      if (name.indexOf('hint-') === 0) continue;
+      if (name === 'onclick') { el.__h = sub(val, scope); continue; }
+      el.setAttribute(name, val.indexOf('{{') > -1 ? sub(val, scope) : val);
+    }
+    if (el.__h) el.addEventListener('click', function (e) { if (this.__h) this.__h(e); });
+    node.childNodes.forEach(function (c) { proc(c, scope, el); });
+    out.appendChild(el);
+  }
+  function morph(a, b) {
+    if (a.nodeType !== b.nodeType || a.nodeName !== b.nodeName) { a.parentNode.replaceChild(b, a); return; }
+    if (a.nodeType === 3) { if (a.nodeValue !== b.nodeValue) a.nodeValue = b.nodeValue; return; }
+    if (a.nodeType !== 1) return;
+    for (var i = a.attributes.length - 1; i >= 0; i--) { var n = a.attributes[i].name; if (!b.hasAttribute(n)) a.removeAttribute(n); }
+    for (var j = 0; j < b.attributes.length; j++) { var at = b.attributes[j]; if (a.getAttribute(at.name) !== at.value) a.setAttribute(at.name, at.value); }
+    if (b.__h) { if (!a.__h) a.addEventListener('click', function (e) { if (this.__h) this.__h(e); }); a.__h = b.__h; } else { a.__h = null; }
+    var ac = Array.prototype.slice.call(a.childNodes), bc = Array.prototype.slice.call(b.childNodes);
+    for (var k = 0; k < bc.length; k++) { if (k < ac.length) morph(ac[k], bc[k]); else a.appendChild(bc[k]); }
+    for (var m = bc.length; m < ac.length; m++) a.removeChild(ac[m]);
+  }
+  function build() {
+    var vals = comp.renderVals();
+    var wrap = document.createElement('div');
+    tpl.content.childNodes.forEach(function (c) { proc(c, vals, wrap); });
+    return wrap;
+  }
+  var pending = false;
+  comp.setState = function (o) {
+    for (var k in o) comp.state[k] = o[k];
+    if (pending) return; pending = true;
+    requestAnimationFrame(function () { pending = false; morph(root, (function () { var w = build(); var r = root.cloneNode(false); while (w.firstChild) r.appendChild(w.firstChild); return r; })()); });
+  };
+  var first = build();
+  while (first.firstChild) root.appendChild(first.firstChild);
+})();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clases privadas y retiros · GYMIANAI</title>
+<meta name="description" content="MIANAI World · Naiara Saiz: Método GYMIANAI, clases privadas y retiros de yoga y pilates en Cap Cana y Costa Rica, guías MIANAI Abroad, libro Destino y PodMianai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F3EE}
+a{color:#1C1917}a:hover{color:#7D6545}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:400}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.kb{animation:kb 16s cubic-bezier(.2,.6,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.rise{animation:rise 1.4s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.3s}.d2{animation-delay:.6s}.d3{animation-delay:.9s}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq{display:flex;width:max-content;animation:mq 45s linear infinite}
+.zoom{overflow:hidden}.zoom img{transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}.zoom:hover img{transform:scale(1.06)}
+.btn{transition:background .5s,color .5s,letter-spacing .5s}.btn:hover{letter-spacing:.34em}
+.row{transition:background .5s}.row:hover{background:#FBF8F3}
+.opt{transition:background .4s,color .4s,border-color .4s}
+@media(prefers-reduced-motion:reduce){.kb,.rise,.mq{animation:none}}
+</style>
+<style>html{scroll-behavior:smooth}img{max-width:100%}</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div style="font-family: Jost, system-ui, sans-serif; font-weight: 300; color: #1C1917; background: #F7F3EE; width: 100%">
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(247,243,238,0.96); border-bottom: 1px solid #E6DED4">
+<nav style="max-width: 1320px; margin: 0 auto; padding: 20px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px">
+<a href="index.html" style="font-family: 'Cormorant Garamond', serif; font-size: 21px; letter-spacing: 0.36em; text-decoration: none">MIANAI WORLD</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 10px; font-weight: 400; letter-spacing: 0.24em; text-transform: uppercase">
+<a href="metodo.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid transparent">Método</a>
+<a href="clases.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid #B89B72">Clases privadas y retiros</a>
+<a href="libro.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid transparent">Libro y podcast</a>
+<a href="abroad.html" style="text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid transparent">MIANAI Abroad</a>
+<!--LANG--><span style="display: flex; gap: 8px; align-items: center; letter-spacing: 0.2em"><span style="color: #1C1917; font-weight: 500">ES</span><span style="color: #B89B72">·</span><a href="clases-en.html" style="text-decoration: none; color: #6B625C">EN</a></span><!--/LANG-->
+<a class="btn" href="{{linkReservar}}" style="background: #1C1917; color: #F7F3EE; text-decoration: none; padding: 12px 22px">Reservar</a>
+</div>
+</nav>
+</header>
+<section style="position: relative; min-height: 620px; display: flex; align-items: flex-end; overflow: hidden; color: #F7F3EE">
+<img class="kb" src="img/hero-villa-ocean.jpg" alt="Villa con piscina frente al Pacífico" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 55%">
+<div style="position: absolute; inset: 0; background: rgba(20,17,15,0.45)"></div>
+<div style="position: relative; max-width: 1320px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 120px 40px 80px; display: flex; flex-direction: column; gap: 20px">
+<span class="rise" style="font-size: 10px; font-weight: 400; letter-spacing: 0.5em; text-transform: uppercase; color: #E8DCC8">GYMIANAI · Clases privadas y retiros</span>
+<h1 class="rise d1" style="margin: 0; font-size: 58px; font-weight: 300; line-height: 1.05; letter-spacing: 0.02em; max-width: 900px">Bienestar a medida, <i>en el paraíso</i></h1>
+<p class="rise d2" style="margin: 0; font-size: 16px; line-height: 1.8; color: #EFE7DC; max-width: 600px">Clases privadas de yoga y pilates en tu villa, y retiros exclusivos de cinco días en Costa Rica y Cap Cana.</p>
+</div>
+</section>
+
+<!-- DOS FORMAS -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 110px 40px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 32px">
+<a href="#clases" style="text-decoration: none; color: #F7F3EE; background: #1C1917; padding: 40px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">01 · Clases privadas</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1.05">Tu práctica, en tu villa</span>
+<span style="font-size: 15px; line-height: 1.75; color: #CFC6BE">Yoga, mat pilates y pilates acuático para 1 a 5 personas, en tu villa y a tu hora.</span>
+<span style="font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase; margin-top: 8px; color: #F7F3EE">Diseñar mi clase ↓</span>
+</a>
+<a href="#retiros" style="text-decoration: none; color: #1C1917; border: 1px solid #1C1917; padding: 40px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">02 · Retiros</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1.05">Cinco días para volver a ti</span>
+<span style="font-size: 15px; line-height: 1.75; color: #4A433F">Para parejas o singles. Grupos muy reducidos en Manuel Antonio y en villas privadas de Cap Cana.</span>
+<span style="font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase; margin-top: 8px">Ver retiros ↓</span>
+</a>
+</section>
+
+
+<!-- CLASES EXPLICADAS -->
+<section style="background: #FFFFFF; border-bottom: 1px solid #E6DED4">
+<div style="max-width: 1240px; margin: 0 auto; padding: 120px 40px; display: flex; flex-direction: column; gap: 60px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-end; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #7D6545">Clases privadas</span>
+<h2 style="margin: 0; font-size: 58px; line-height: 1.0">Tu práctica, <i>en tu villa</i></h2>
+</div>
+<p style="flex: 0 1 480px; margin: 0; font-size: 16px; line-height: 1.85; color: #4A433F">Sesiones individuales o para grupos de hasta 5 personas, adaptadas a tu nivel, en español o en inglés. Llevo todo el material y me desplazo hasta ti.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); border-top: 1px solid #1C1917">
+<div style="padding: 34px 32px 8px 0; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #7D6545">I.</span><h3 style="margin: 0; font-size: 34px">Yoga</h3><p style="margin: 0; font-size: 15px; line-height: 1.75; color: #4A433F">Movilidad, respiración y calma. Al amanecer o al atardecer, con vistas a tu jardín o al mar.</p><span style="font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase">Desde 160 USD</span></div>
+<div style="padding: 34px 32px 8px 0; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #7D6545">II.</span><h3 style="margin: 0; font-size: 34px">Mat Pilates</h3><p style="margin: 0; font-size: 15px; line-height: 1.75; color: #4A433F">Fuerza, core y postura con un trabajo preciso y consciente de todo el cuerpo.</p><span style="font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase">Desde 180 USD</span></div>
+<div style="padding: 34px 32px 8px 0; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #7D6545">III.</span><h3 style="margin: 0; font-size: 34px">Pilates acuático</h3><p style="margin: 0; font-size: 15px; line-height: 1.75; color: #4A433F">En la piscina de tu villa: bajo impacto, máxima resistencia y una experiencia distinta.</p><span style="font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase">Desde 280 USD</span></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E6DED4; border: 1px solid #E6DED4">
+<div style="background: #FFFFFF; padding: 30px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 300; color: #B89B72">01</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px">Diseña tu clase</span><span style="font-size: 14px; line-height: 1.7; color: #4A433F">Elige lugar, disciplina, personas y formato aquí abajo y verás el precio al momento.</span></div>
+<div style="background: #FFFFFF; padding: 30px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 300; color: #B89B72">02</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px">Reserva</span><span style="font-size: 14px; line-height: 1.7; color: #4A433F">Pulsa Reservar y escríbeme. Te confirmo el día y la hora personalmente.</span></div>
+<div style="background: #FFFFFF; padding: 30px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 300; color: #B89B72">03</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px">Disfruta</span><span style="font-size: 14px; line-height: 1.7; color: #4A433F">Llego a tu villa con todo el material. Tú solo tienes que estar.</span></div>
+</div>
+</div>
+</section>
+
+<!-- CONFIGURADOR -->
+<section id="clases" style="max-width: 1320px; margin: 0 auto; padding: 120px 40px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-end; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #7D6545">Configurador</span>
+<h2 style="margin: 0; font-size: 58px; line-height: 1.0">Diseña tu <i>clase</i></h2>
+</div>
+<p style="flex: 0 1 460px; margin: 0; font-size: 15px; line-height: 1.85; color: #4A433F">Elige dónde, qué y con quién, y verás el precio al momento. Material y desplazamiento incluidos. Clases en español o en inglés.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 56px; align-items: stretch">
+<div class="zoom" style="flex: 1 1 420px; min-height: 640px; position: relative">
+<img src="{{locImg}}" alt="{{locAlt}}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; left: 28px; bottom: 28px; right: 28px; background: rgba(247,243,238,0.95); padding: 20px 24px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">{{locName}}</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 22px">Temporada: {{locSeason}}</span>
+</div>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 30px">
+<div style="display: flex; flex-direction: column; gap: 14px"><span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">01 · Dónde</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{locs}}" as="o" hint-placeholder-count="3">
+<button class="opt" onClick="{{o.pick}}" style="min-height: 48px; padding: 12px 20px; border: 1px solid {{o.bd}}; background: {{o.bg}}; color: {{o.fg}}; cursor: pointer; font-family: Jost, sans-serif; font-size: 13px; font-weight: 400; letter-spacing: 0.06em; text-align: left">{{o.label}}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px"><span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">02 · Disciplina</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{svcs}}" as="o" hint-placeholder-count="3">
+<button class="opt" onClick="{{o.pick}}" style="min-height: 48px; padding: 12px 20px; border: 1px solid {{o.bd}}; background: {{o.bg}}; color: {{o.fg}}; cursor: pointer; font-family: Jost, sans-serif; font-size: 13px; font-weight: 400; letter-spacing: 0.06em; text-align: left">{{o.label}}</button>
+</sc-for>
+</div>
+<span style="font-size: 14px; color: #6B625C">{{svcDesc}}</span></div>
+<div style="display: flex; flex-direction: column; gap: 14px"><span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">03 · Personas</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ppls}}" as="o" hint-placeholder-count="3">
+<button class="opt" onClick="{{o.pick}}" style="min-height: 48px; padding: 12px 20px; border: 1px solid {{o.bd}}; background: {{o.bg}}; color: {{o.fg}}; cursor: pointer; font-family: Jost, sans-serif; font-size: 13px; font-weight: 400; letter-spacing: 0.06em; text-align: left">{{o.label}}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px"><span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">04 · Formato</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{packs}}" as="o" hint-placeholder-count="3">
+<button class="opt" onClick="{{o.pick}}" style="min-height: 48px; padding: 12px 20px; border: 1px solid {{o.bd}}; background: {{o.bg}}; color: {{o.fg}}; cursor: pointer; font-family: Jost, sans-serif; font-size: 13px; font-weight: 400; letter-spacing: 0.06em; text-align: left">{{o.label}}</button>
+</sc-for>
+</div>
+</div>
+<div style="background: #1C1917; color: #F7F3EE; padding: 36px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">Tu precio</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 58px; font-weight: 300; line-height: 1">{{total}}</span>
+<span style="font-size: 13px; color: #CFC6BE">{{detalle}}</span>
+</div>
+<a class="btn" href="{{reservaLink}}" style="background: #F7F3EE; color: #1C1917; text-decoration: none; padding: 20px 40px; font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Reservar</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- RETIROS EXPLICADOS -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 90px 40px 110px; display: flex; flex-wrap: wrap; gap: 72px; align-items: center">
+<div class="zoom" style="flex: 1 1 420px; height: 620px"><img src="img/nauyaca-hd.jpg" alt="Catarata Nauyaca en Costa Rica" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #7D6545">Los retiros</span>
+<h2 style="margin: 0; font-size: 56px; line-height: 1.02">Un paréntesis <i>de lujo</i> para cuerpo y mente</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #4A433F">Cinco días lejos del ruido, entre la selva, el océano y una villa privada, con yoga, pilates y tiempo para ti. Como mucho cinco parejas o cinco personas por retiro, para que cada detalle sea a tu medida.</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: #E6DED4; border: 1px solid #E6DED4">
+<div style="background: #F7F3EE; padding: 24px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">Duración</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 26px">5 días</span></div>
+<div style="background: #F7F3EE; padding: 24px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">Grupo</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 26px">Máximo 5</span></div>
+<div style="background: #F7F3EE; padding: 24px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">Para quién</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 26px">Parejas o singles</span></div>
+<div style="background: #F7F3EE; padding: 24px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545">Dónde</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 26px">Costa Rica · Cap Cana</span></div>
+</div>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #1C1917">
+<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #7D6545; padding: 18px 0 6px">Qué incluye</span>
+<div style="display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #E6DED4; font-size: 15px; color: #4A433F"><span style="color: #B89B72">✦</span><span>Alojamiento en villa</span></div>
+<div style="display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #E6DED4; font-size: 15px; color: #4A433F"><span style="color: #B89B72">✦</span><span>Clases diarias de yoga y pilates</span></div>
+<div style="display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #E6DED4; font-size: 15px; color: #4A433F"><span style="color: #B89B72">✦</span><span>Experiencias en la naturaleza</span></div>
+<div style="display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #E6DED4; font-size: 15px; color: #4A433F"><span style="color: #B89B72">✦</span><span>Acompañamiento personal de Naiara durante todo el retiro</span></div>
+</div>
+</div>
+</section>
+
+<!-- RETIROS -->
+<section id="retiros" style="position: relative; overflow: hidden; color: #F7F3EE">
+<img src="img/nauyaca-hd.jpg" alt="Catarata Nauyaca en la selva de Costa Rica" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; filter: blur(0.4px)">
+<div style="position: absolute; inset: 0; background: rgba(20,17,15,0.62)"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 130px 40px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #E8DCC8">Retiros 2027 · Plazas muy limitadas</span>
+<h2 style="margin: 0; font-size: 84px; font-weight: 300; line-height: 0.96">Cinco días<br><i>para volver a ti</i></h2>
+</div>
+<div style="display: flex; gap: 6px; border: 1px solid rgba(232,220,200,0.5); padding: 5px">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="3">
+<button onClick="{{t.pick}}" style="font-family: Jost, sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; border: 0; cursor: pointer; padding: 14px 22px; min-height: 44px; background: {{t.bg}}; color: {{t.fg}}">{{t.label}}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; border-top: 1px solid rgba(232,220,200,0.5)">
+<sc-for list="{{retiros}}" as="r" hint-placeholder-count="5">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; padding: 32px 0; border-bottom: 1px solid rgba(232,220,200,0.3)">
+<div style="flex: 0 0 170px; display: flex; flex-direction: column; gap: 2px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 52px; font-weight: 300; line-height: 1">{{r.dias}}</span>
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.26em; text-transform: uppercase; color: #E8DCC8">{{r.mes}}</span>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">{{r.lugar}}</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 32px; line-height: 1.1">{{r.titulo}}</span>
+<span style="font-size: 14px; color: #DCD3C9">{{r.detalle}}</span>
+</div>
+<div style="flex: 0 1 260px; display: flex; flex-direction: column; align-items: flex-end; gap: 12px; text-align: right">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 26px">{{r.precio}}</span>
+<span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #E8DCC8">{{r.faltan}}</span>
+<a class="btn" href="{{r.link}}" style="background: #F7F3EE; color: #1C1917; text-decoration: none; padding: 15px 26px; font-size: 10px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Solicitar plaza</a>
+</div>
+</div>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 13px; color: #DCD3C9">Incluye alojamiento en villa, clases diarias de yoga y pilates, y experiencias en la naturaleza. Fechas sujetas a confirmación.</p>
+</div>
+</section>
+
+
+<!-- CTA CLASES -->
+<section style="max-width: 940px; margin: 0 auto; padding: 120px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px">
+<span style="font-size: 11px; font-weight: 400; letter-spacing: 0.46em; text-transform: uppercase; color: #7D6545">¿Tienes dudas?</span>
+<h2 style="margin: 0; font-size: 54px; line-height: 1.02">Escríbeme y lo <i>organizamos</i></h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.85; color: #4A433F; max-width: 560px">Grupos de más de 5 personas, eventos en villas o fechas especiales: cuéntame qué tienes en mente.</p>
+<a class="btn" href="{{linkReservar}}" style="background: #1C1917; color: #F7F3EE; text-decoration: none; padding: 20px 40px; font-size: 11px; font-weight: 500; letter-spacing: 0.26em; text-transform: uppercase">Contactar</a>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #1C1917; color: #CFC6BE">
+<div style="max-width: 1320px; margin: 0 auto; padding: 72px 40px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; font-size: 14px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 24px; letter-spacing: 0.34em; color: #F7F3EE">MIANAI WORLD</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px">Mente, cuerpo y alma.</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 10px; font-weight: 400; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">Instagram</span>
+<a href="https://instagram.com/gymianai" style="color: #CFC6BE; text-decoration: none">@gymianai</a>
+<a href="https://instagram.com/mianai_world" style="color: #CFC6BE; text-decoration: none">@mianai_world</a>
+<a href="https://instagram.com/podmianai" style="color: #CFC6BE; text-decoration: none">@podmianai</a>
+<a href="https://instagram.com/naiara_saiz_" style="color: #CFC6BE; text-decoration: none">@naiara_saiz_</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 10px; font-weight: 400; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">TikTok</span>
+<a href="https://tiktok.com/@gymianai" style="color: #CFC6BE; text-decoration: none">@gymianai</a>
+<a href="https://tiktok.com/@mianaiabroad" style="color: #CFC6BE; text-decoration: none">@mianaiabroad</a>
+<a href="https://tiktok.com/@naiara_saiz" style="color: #CFC6BE; text-decoration: none">@naiara_saiz</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 10px; font-weight: 400; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB58E">Contacto y reservas</span>
+<a href="mailto:info@gymianai.com" style="color: #F7F3EE; text-decoration: none; font-family: 'Cormorant Garamond', serif; font-size: 20px">info@gymianai.com</a>
+<a href="mailto:info@gymianai.com?subject=Reserva%20clase%20privada" style="color: #CFC6BE; text-decoration: none">Reservar clase privada</a>
+<a href="https://tally.so/r/o9MazV" style="color: #CFC6BE; text-decoration: none">Solicitar plaza en un retiro</a>
+<a href="metodo.html" style="color: #CFC6BE; text-decoration: none">Método GYMIANAI</a>
+<a href="mailto:info@gymianai.com?subject=Inversi%C3%B3n%20en%20MIANAI" style="color: #CDB58E; text-decoration: none">Invertir en MIANAI</a>
+</div>
+</div>
+</footer>
+
+</div>
+</template>
+<script>
+class DCLogic { constructor() { this.state = {}; } }
+class Component extends DCLogic {
+renderVals() {
+const p = this.props;
+const st = this.state || {};
+const hoy = new Date();
+const faltan = (iso) => { const d = Math.ceil((new Date(iso + 'T00:00:00') - hoy) / 86400000); return d > 1 ? 'Faltan ' + d + ' días' : d === 1 ? 'Mañana' : d === 0 ? 'Hoy' : 'En curso'; };
+const f = st.f || 'todos';
+const todos = [
+{ t: 'parejas', inicio: '2027-02-08', dias: '8 – 12', mes: 'Febrero 2027', lugar: 'Manuel Antonio · Costa Rica', titulo: 'Retiro para parejas', detalle: 'Justo antes de San Valentín · máximo 5 parejas', precio: '12.000 USD por pareja' },
+{ t: 'singles', inicio: '2027-02-15', dias: '15 – 19', mes: 'Febrero 2027', lugar: 'Manuel Antonio · Costa Rica', titulo: 'Retiro singles', detalle: 'Máximo 5 personas', precio: '7.000 USD por persona' },
+{ t: 'ambos', inicio: '2027-03-15', dias: '15 – 19', mes: 'Marzo 2027', lugar: 'Manuel Antonio · Costa Rica', titulo: 'Retiro · segunda fecha', detalle: 'Para parejas o singles, según demanda', precio: 'Consultar' },
+{ t: 'parejas', inicio: '2027-11-08', dias: '8 – 12', mes: 'Noviembre 2027', lugar: 'Cap Cana · República Dominicana', titulo: 'Retiro de lujo para parejas', detalle: 'Villa privada · máximo 5 parejas', precio: '30.000 USD por pareja' },
+{ t: 'singles', inicio: '2027-11-15', dias: '15 – 19', mes: 'Noviembre 2027', lugar: 'Cap Cana · República Dominicana', titulo: 'Retiro de lujo singles', detalle: 'Villa privada · grupo reducido', precio: '18.000 USD por persona' }
+];
+const link = p.linkRetiros ?? 'https://tally.so/r/o9MazV';
+const retiros = todos.filter((r) => f === 'todos' || r.t === f || r.t === 'ambos').map((r) => ({ ...r, faltan: faltan(r.inicio), link }));
+const tabs = [['todos', 'Todos'], ['parejas', 'Parejas'], ['singles', 'Singles']].map(([id, label]) => ({ label, bg: f === id ? '#F7F3EE' : 'transparent', fg: f === id ? '#1C1917' : '#F7F3EE', pick: () => this.setState({ f: id }) }));
+const loc = st.loc || 'cc', svc = st.svc || 'yoga', ppl = st.ppl || 1, pack = st.pack || '1';
+const LOC = { cc: ['Cap Cana · Punta Cana', 'julio – agosto · noviembre – enero', 'img/villa-pool.jpg', 'Piscina infinita en villa del Caribe'], cr: ['Manuel Antonio · Costa Rica', 'febrero – abril', 'img/hero-villa-ocean.jpg', 'Villa con piscina frente al Pacífico en Manuel Antonio'] };
+const SVC = { yoga: ['Yoga', 160, 40, 'Movilidad, respiración y calma, al amanecer o al atardecer.'], mat: ['Mat Pilates', 180, 40, 'Fuerza, core y postura con un trabajo preciso y consciente.'], agua: ['Pilates acuático', 280, 60, 'En la piscina de tu villa: bajo impacto y máxima resistencia.'] };
+const PACK = { '1': ['Clase suelta', 1, 0], '5': ['Pack 5 clases · −15 %', 5, 0.15], '10': ['Pack 10 clases · −25 %', 10, 0.25] };
+const mk = (list, cur, key) => list.map(([id, lab]) => ({ label: lab, bg: cur === id ? '#1C1917' : '#FFFFFF', fg: cur === id ? '#F7F3EE' : '#1C1917', bd: cur === id ? '#1C1917' : '#E6DED4', pick: () => this.setState({ [key]: id }) }));
+const locs = mk([['cc', 'Cap Cana · Punta Cana'], ['cr', 'Manuel Antonio · Costa Rica']], loc, 'loc');
+const svcs = mk([['yoga', 'Yoga'], ['mat', 'Mat Pilates'], ['agua', 'Pilates acuático']], svc, 'svc');
+const ppls = mk([[1, '1 persona'], [2, '2'], [3, '3'], [4, '4'], [5, '5']], ppl, 'ppl');
+const packs = mk([['1', 'Clase suelta'], ['5', 'Pack 5 · −15 %'], ['10', 'Pack 10 · −25 %']], pack, 'pack');
+const S = SVC[svc], K = PACK[pack];
+const porClase = S[1] + S[2] * (ppl - 1);
+const tot = Math.round(porClase * K[1] * (1 - K[2]));
+const fmt = (n) => n.toLocaleString('es-ES') + ' USD';
+const detalle = S[0] + ' · ' + ppl + (ppl === 1 ? ' persona' : ' personas') + ' · ' + K[0] + (K[1] > 1 ? ' · ' + fmt(Math.round(tot / K[1])) + ' por clase' : '');
+const base = p.linkReservar ?? '#';
+const msg = 'Hola Naiara, me gustaría reservar: ' + S[0] + ', ' + ppl + (ppl === 1 ? ' persona' : ' personas') + ', ' + K[0] + ', en ' + LOC[loc][0] + ' (' + fmt(tot) + ').';
+const reservaLink = base.indexOf('wa.me') > -1 ? base + (base.indexOf('?') > -1 ? '&' : '?') + 'text=' + encodeURIComponent(msg) : base.indexOf('mailto:') === 0 ? 'mailto:info@gymianai.com?subject=' + encodeURIComponent('Reserva clase privada · ' + S[0]) + '&body=' + encodeURIComponent(msg) : base;
+
+return {
+tabs, retiros, locs, svcs, ppls, packs, detalle, reservaLink,
+total: fmt(tot),
+svcDesc: S[3],
+locName: LOC[loc][0], locSeason: LOC[loc][1], locImg: LOC[loc][2], locAlt: LOC[loc][3],
+linkReservar: p.linkReservar ?? 'mailto:info@gymianai.com?subject=Reserva%20GYMIANAI',
+linkEmail: p.linkEmail ?? 'mailto:info@gymianai.com',
+linkMaster: p.linkMaster ?? 'https://naiarafit.gumroad.com/l/owvyge',
+linkCurso: p.linkCurso ?? 'https://naiarafit.gumroad.com/l/zyzram',
+linkLibro: p.linkLibro ?? 'https://naiarafit.gumroad.com/l/kcaghn',
+linkGuia1: p.linkGuia1 ?? 'https://2928050002796.gumroad.com/l/xrlwfa',
+linkGuia2: p.linkGuia2 ?? 'https://2928050002796.gumroad.com/l/bzztka',
+linkRetiros: p.linkRetiros ?? 'https://tally.so/r/o9MazV',
+linkSpotify: p.linkSpotify ?? 'https://open.spotify.com/show/295Kn05jdA35t4zAADjrcH',
+linkYoutube: p.linkYoutube ?? 'https://www.youtube.com/@GYMIANAI',
+linkTiktokAbroad: p.linkTiktokAbroad ?? 'https://tiktok.com/@mianaiabroad'
+};
+}
+}
+
+const comp = new Component();
+comp.props = {"linkReservar": "mailto:info@gymianai.com?subject=Reserva%20GYMIANAI", "linkEmail": "mailto:info@gymianai.com", "linkMaster": "https://naiarafit.gumroad.com/l/owvyge", "linkCurso": "https://naiarafit.gumroad.com/l/zyzram", "linkLibro": "https://naiarafit.gumroad.com/l/kcaghn", "linkGuia1": "https://2928050002796.gumroad.com/l/xrlwfa", "linkGuia2": "https://2928050002796.gumroad.com/l/bzztka", "linkRetiros": "https://tally.so/r/o9MazV", "linkSpotify": "https://open.spotify.com/show/295Kn05jdA35t4zAADjrcH", "linkYoutube": "https://www.youtube.com/@GYMIANAI", "linkTiktokAbroad": "https://tiktok.com/@mianaiabroad"};
+(function () {
+  var tpl = document.getElementById('tpl');
+  var root = document.getElementById('app');
+  var HOLE = /\{\{\s*([\w.$]+)\s*\}\}/g;
+  function look(path, scope) {
+    if (path === 'true') return true;
+    if (path === 'false') return false;
+    var parts = path.split('.'), cur = scope;
+    for (var i = 0; i < parts.length; i++) { if (cur == null) return undefined; cur = cur[parts[i]]; }
+    return cur;
+  }
+  function sub(str, scope) {
+    var whole = str.match(/^\{\{\s*([\w.$]+)\s*\}\}$/);
+    if (whole) return look(whole[1], scope);
+    return str.replace(HOLE, function (_, p) { var v = look(p, scope); return v == null ? '' : v; });
+  }
+  function proc(node, scope, out) {
+    if (node.nodeType === 3) {
+      var t = node.nodeValue;
+      out.appendChild(document.createTextNode(t.indexOf('{{') > -1 ? String(sub(t, scope) == null ? '' : sub(t, scope)) : t));
+      return;
+    }
+    if (node.nodeType !== 1) return;
+    var tag = node.tagName.toLowerCase();
+    if (tag === 'sc-for') {
+      var list = sub(node.getAttribute('list'), scope) || [];
+      var as = node.getAttribute('as');
+      for (var i = 0; i < list.length; i++) {
+        var s2 = Object.create(scope); s2[as] = list[i]; s2.$index = i;
+        node.childNodes.forEach(function (c) { proc(c, s2, out); });
+      }
+      return;
+    }
+    if (tag === 'sc-if') {
+      if (sub(node.getAttribute('value'), scope)) node.childNodes.forEach(function (c) { proc(c, scope, out); });
+      return;
+    }
+    var el = document.createElementNS(node.namespaceURI, node.localName);
+    for (var a = 0; a < node.attributes.length; a++) {
+      var at = node.attributes[a], name = at.name, val = at.value;
+      if (name.indexOf('hint-') === 0) continue;
+      if (name === 'onclick') { el.__h = sub(val, scope); continue; }
+      el.setAttribute(name, val.indexOf('{{') > -1 ? sub(val, scope) : val);
+    }
+    if (el.__h) el.addEventListener('click', function (e) { if (this.__h) this.__h(e); });
+    node.childNodes.forEach(function (c) { proc(c, scope, el); });
+    out.appendChild(el);
+  }
+  function morph(a, b) {
+    if (a.nodeType !== b.nodeType || a.nodeName !== b.nodeName) { a.parentNode.replaceChild(b, a); return; }
+    if (a.nodeType === 3) { if (a.nodeValue !== b.nodeValue) a.nodeValue = b.nodeValue; return; }
+    if (a.nodeType !== 1) return;
+    for (var i = a.attributes.length - 1; i >= 0; i--) { var n = a.attributes[i].name; if (!b.hasAttribute(n)) a.removeAttribute(n); }
+    for (var j = 0; j < b.attributes.length; j++) { var at = b.attributes[j]; if (a.getAttribute(at.name) !== at.value) a.setAttribute(at.name, at.value); }
+    if (b.__h) { if (!a.__h) a.addEventListener('click', function (e) { if (this.__h) this.__h(e); }); a.__h = b.__h; } else { a.__h = null; }
+    var ac = Array.prototype.slice.call(a.childNodes), bc = Array.prototype.slice.call(b.childNodes);
+    for (var k = 0; k < bc.length; k++) { if (k < ac.length) morph(ac[k], bc[k]); else a.appendChild(bc[k]); }
+    for (var m = bc.length; m < ac.length; m++) a.removeChild(ac[m]);
+  }
+  function build() {
+    var vals = comp.renderVals();
+    var wrap = document.createElement('div');
+    tpl.content.childNodes.forEach(function (c) { proc(c, vals, wrap); });
+    return wrap;
+  }
+  var pending = false;
+  comp.setState = function (o) {
+    for (var k in o) comp.state[k] = o[k];
+    if (pending) return; pending = true;
+    requestAnimationFrame(function () { pending = false; morph(root, (function () { var w = build(); var r = root.cloneNode(false); while (w.firstChild) r.appendChild(w.firstChild); return r; })()); });
+  };
+  var first = build();
+  while (first.firstChild) root.appendChild(first.firstChild);
+})();
+
+</script>
+</body>
+</html>
