@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SWIMIANAI</title>
+<meta name="description" content="SWIMIANAI, bikinis. Colección Países: Costa Rica, Punta Cana, Colombia, Ibiza y Brasil.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--n:#000;--b:#f3f0eb;--g:#a5a19b;--l:#34322f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;background:var(--n)}
+body{margin:0;background:var(--n);color:var(--b);font:300 18px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ol,ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,.marca,.top b{font:400 24px/1.15 Cinzel,'Times New Roman',serif}
+h2{font-size:clamp(30px,3.6vw,50px);letter-spacing:.04em;text-wrap:balance}
+a{color:inherit;text-underline-offset:6px;text-decoration-thickness:1px}
+:focus-visible{outline:1px solid var(--b);outline-offset:6px}
+.in{max-width:1080px;margin:auto;padding-inline:max(20px,5vw)}
+.band{padding-block:clamp(96px,14vw,208px)}
+.sub{color:var(--g);max-width:46ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 34px;border:1px solid var(--b);background:transparent;color:var(--b);font:400 16px Jost,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .4s,color .4s}
+.btn:hover{background:var(--b);color:#000}
+.aviso{color:var(--g);font-size:14px;text-align:center;padding:8px 16px 0}
+nav{position:sticky;top:0;z-index:5;background:var(--n)}
+nav .in{max-width:none;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:84px;gap:16px}
+nav a{text-decoration:none;padding-block:10px;font-size:16px}nav a:hover{text-decoration:underline}
+nav a:last-child{justify-self:end}
+nav .marca{font-size:clamp(17px,2vw,24px);letter-spacing:.24em;margin-right:-.24em}nav .marca:hover{text-decoration:none}
+.hero{min-height:calc(100vh - 116px);display:grid;align-content:center;justify-items:center;text-align:center;gap:clamp(24px,3.4vh,40px);padding:16px 20px clamp(48px,8vh,88px)}
+.emb{width:min(56vh,460px,82vw);height:auto;display:block}
+.hero p{font-size:20px}
+.cen{display:grid;justify-items:center;text-align:center;gap:22px}
+#lista{margin-top:clamp(56px,8vw,112px)}
+#lista li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:clamp(20px,5vw,72px);border-top:1px solid var(--l);padding:clamp(22px,2.8vw,36px) 0}
+#lista li:last-child{border-bottom:1px solid var(--l)}
+#lista h3{font-size:clamp(25px,3.6vw,46px);letter-spacing:.05em}#lista p{color:var(--g);font-size:19px}
+.pronto{color:var(--g);min-width:7em;text-align:right;padding:0!important}.lanza{margin-top:64px}.lanza[hidden]{display:none}
+.nota{color:var(--g);text-align:center;margin-top:36px}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(56px,9vw,128px)}
+.info h2{font-size:clamp(26px,2.6vw,34px);margin-bottom:32px}
+.med div{border-top:1px solid var(--l);padding:16px 0}.med dt{font-weight:400}.med dd,details p{color:var(--g)}
+.med+p{margin-top:18px;color:var(--g)}
+details{border-top:1px solid var(--l)}#faq details:last-child{border-bottom:1px solid var(--l)}
+summary{cursor:pointer;font-weight:400;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--g)}[open]>summary::after{content:"\2212"}
+details p{padding-bottom:20px}
+footer{color:var(--g)}footer .marca{color:var(--b);letter-spacing:.24em;margin-right:-.24em;font-size:clamp(22px,3vw,34px)}
+/* checkout */
+dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:var(--n);color:var(--b)}
+dialog::backdrop{background:#000}
+.demo{color:var(--g);text-align:center;font-size:15px;padding:10px 16px;border-bottom:1px solid var(--l)}
+.top{display:flex;justify-content:space-between;align-items:center;min-height:84px;gap:16px}.top b{font-size:clamp(16px,2vw,21px);letter-spacing:.2em}
+.x{min-height:44px;background:none;border:0;color:var(--b);font:300 16px Jost,sans-serif;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;padding:0}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:clamp(40px,8vw,112px);padding-block:clamp(20px,4vw,56px) 80px;align-items:start}
+.cols h2{margin-bottom:32px}.cols h2:focus{outline:0}
+.migas{display:flex;gap:26px;margin-bottom:32px;font-size:16px;color:var(--g)}.migas li{padding-bottom:4px}.migas [aria-current]{color:var(--b);border-bottom:1px solid}
+fieldset{border:0;border-top:1px solid var(--l);margin:0;padding:24px 0 28px}fieldset:last-of-type{border-bottom:1px solid var(--l)}
+.pieza{display:flex;align-items:center;gap:14px;min-height:44px;cursor:pointer;font:400 20px/1.2 Jost,sans-serif}
+.pieza span{margin-left:auto;color:var(--g)}.pieza input{width:20px;height:20px;accent-color:var(--b);margin:0}
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}
+.tl label{position:relative;display:grid;place-items:center;min-height:50px;border:1px solid #6b6761;cursor:pointer;font-weight:400}
+.tl input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.tl label:has(:checked){background:var(--b);color:#000;border-color:var(--b)}.tl label:has(:focus-visible){outline:1px solid var(--b);outline-offset:4px}
+fieldset:has(.pieza input:not(:checked)) .tl{opacity:.35}
+.campos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px}.campos .w{grid-column:1/-1}
+.campos label{display:block;color:var(--g);font-size:16px}
+.campos input{width:100%;height:46px;border:0;border-bottom:1px solid #6b6761;border-radius:0;background:transparent;color:var(--b);font:300 19px Jost,sans-serif;padding:0}
+.campos input:focus{outline:0;border-bottom-color:var(--b);box-shadow:0 1px 0 var(--b)}
+.err{color:#ffb4a8;font-weight:400;min-height:1.65em;margin:14px 0 8px}
+.acc{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center}
+dialog .btn{background:var(--b);color:#000}dialog .btn:hover{background:transparent;color:var(--b)}
+.res{border:1px solid var(--l);padding:28px}.res h3{font-size:28px;margin-bottom:18px}
+.res dl div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px solid var(--l);color:var(--g)}.res .tot{color:var(--b);font-weight:400;font-size:20px}
+.caja{border-block:1px solid var(--l);padding:26px 0;margin-bottom:28px;max-width:56ch}
+[data-p="3"]{padding-bottom:8px}
+@media(max-width:820px){.info,.cols{grid-template-columns:minmax(0,1fr)}.res{order:-1;padding:20px}}
+@media(max-width:560px){#lista li{grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}#lista p{grid-row:2}#lista .pronto,#lista .btn{grid-row:1/3;grid-column:2;padding:0 22px}.campos{grid-template-columns:minmax(0,1fr)}dialog .btn{width:100%}nav .in{min-height:68px;gap:10px;padding-inline:16px}nav a{font-size:15px}nav .marca{letter-spacing:.12em;margin:0;font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head><body>
+<div class="aviso" id="aviso" hidden>Muestra: el pago es una demostración</div>
+<nav aria-label="Principal"><div class="in"><a href="#swimianai">Colección</a><a class="marca" href="#inicio">SWIMIANAI</a><a href="#tallas">Tallas</a></div></nav>
+<main>
+<header class="hero" id="inicio"><h1 style="line-height:0"><svg class="emb" viewBox="0 0 920 920" role="img" aria-label="Logo de SWIMIANAI: una S en forma de ola dentro de un círculo"><path d="M155 640A366 366 0 1 1 791 632" fill="none" stroke="#e9e6e1" stroke-width="6"/><image href="img/swimianai-ola.webp" x="200" y="140" width="540" height="640"/><path id="arco" d="M118 640A390 390 0 0 0 822 640" fill="none"/><text fill="#e9e6e1" font-family="Cinzel,serif" font-size="66" letter-spacing="19" text-anchor="middle"><textPath href="#arco" startOffset="50%">SWIMIANAI</textPath></text></svg></h1><p>Nuestra primera colección de bikinis</p><a class="btn" href="#swimianai">Ver la colección</a></header>
+<section class="band" id="swimianai"><div class="in"><div class="cen"><h2>Colección Países</h2><p class="sub">Cinco bikinis. Tallas XS, S, M y L.</p></div><ul id="lista"></ul><p class="nota">Precio del bikini completo. Cada pieza por separado, US$69.</p><div class="cen lanza" id="lanza" hidden><p class="sub">Síguenos en Instagram para saber cuándo sale a la venta.</p><a class="btn" href="https://www.instagram.com/swimianai" target="_blank" rel="noopener">Seguir a @swimianai</a></div></div></section>
+<section class="band"><div class="in info"><div id="tallas"><h2>Tu talla</h2><dl class="med">
+<div><dt>Pecho</dt><dd>Pasa la cinta por la parte más ancha, recta y sin apretar.</dd></div>
+<div><dt>Cintura</dt><dd>Mide la parte más estrecha del torso.</dd></div>
+<div><dt>Cadera</dt><dd>Con los pies juntos, mide la parte más ancha.</dd></div></dl>
+<p>¿Dudas entre dos? Mándanos tus medidas por <a href="https://www.instagram.com/swimianai" target="_blank" rel="noopener">Instagram</a>.</p></div><div id="dudas"><h2>Tu compra</h2><div id="faq"></div></div></div></section>
+</main>
+<footer class="band"><div class="in cen"><div class="marca">SWIMIANAI</div><p>Instagram: <a href="https://www.instagram.com/swimianai" target="_blank" rel="noopener">@swimianai</a></p></div></footer>
+<dialog id="caja" aria-labelledby="t1"><div class="demo">Demostración: no se cobra nada y no se guarda lo que escribas.</div><div class="in">
+<div class="top"><b>SWIMIANAI</b><button class="x" id="cerrar" type="button">Volver a la tienda</button></div>
+<div class="cols"><div><ol class="migas" id="migas"><li>Bikini</li><li>Envío</li><li>Pago</li></ol>
+<form data-p="0" novalidate><h2 id="t1" tabindex="-1">Tu talla</h2><div id="piezas"></div><p class="err" role="alert"></p><button class="btn">Continuar al envío</button></form>
+<form data-p="1" novalidate autocomplete="off" hidden><h2 tabindex="-1">Envío</h2><div class="campos">
+<label class="w">Nombre y apellidos<input id="c-nombre" required></label>
+<label>Correo electrónico<input id="c-correo" type="email" required></label><label>Teléfono<input id="c-tel" type="tel" required></label>
+<label class="w">Dirección<input id="c-dir" required></label>
+<label>Ciudad<input id="c-ciudad" required></label><label>Provincia o estado<input id="c-prov" required></label>
+<label>Código postal, si tienes<input id="c-cp"></label><label>País<input id="c-pais" required></label></div>
+<p class="err" role="alert"></p><div class="acc"><button class="btn">Continuar al pago</button><button class="x" type="button" id="ejemplo">Rellenar con datos de ejemplo</button><button class="x" type="button" data-ir="0">Cambiar talla</button></div></form>
+<form data-p="2" hidden><h2 tabindex="-1">Pago</h2><div class="caja"><p>Enviar a:</p><p id="envio"></p></div><p class="caja" style="border-top:0;padding-top:0">En la tienda real, este botón abre PayPal. Tu clienta entra en su cuenta y confirma allí el pago. El cobro aparece a nombre de GYMIANAI.</p><div class="acc"><button class="btn">Simular pago con PayPal</button><button class="x" type="button" data-ir="1">Cambiar dirección</button></div></form>
+<div data-p="3" hidden><h2 tabindex="-1" id="gracias"></h2><p class="caja">Así verá tu clienta la confirmación. Como es una demostración, no hay ningún pedido ni ningún cobro.</p><button class="btn" type="button" id="fin">Volver a la tienda</button></div></div>
+<aside class="res" aria-label="Resumen"><div><h3 id="r-nom"></h3><dl id="r-lin" aria-live="polite"></dl></div></aside></div></div></dialog>
+<script>
+/* ============ DATOS DE LA TIENDA: esto es lo único que hay que cambiar ============
+   nombre: nombre del bikini
+   arriba, abajo: precio de cada pieza en dólares americanos
+   tallas: lista de tallas
+   agotado: true para marcarlo como agotado */
+const PROXIMAMENTE=true; // true: sin botones de compra. Poner false el día del lanzamiento, con el pago real conectado
+const PAGO_DEMO=true; // el checkout es una demostración: no cobra ni envía ni guarda nada
+const PRODUCTOS=[
+ {nombre:"Costa Rica",arriba:69,abajo:69,tallas:["XS","S","M","L"]},
+ {nombre:"Punta Cana",arriba:69,abajo:69,tallas:["XS","S","M","L"]},
+ {nombre:"Colombia",arriba:69,abajo:69,tallas:["XS","S","M","L"]},
+ {nombre:"Ibiza",arriba:69,abajo:69,tallas:["XS","S","M","L"]},
+ {nombre:"Brasil",arriba:69,abajo:69,tallas:["XS","S","M","L"]}
+];
+const DUDAS=[
+ ["¿Cómo pago?","Con PayPal, en su propia página. Tus datos de pago no pasan por esta web."],
+ ["¿Puedo llevar tallas distintas arriba y abajo?","Sí. Al comprar eliges la talla de cada pieza por separado: XS, S, M o L."],
+ ["¿Puedo comprar solo una pieza?","Sí. La parte de arriba y la de abajo se venden por separado."],
+ ["¿Cuánto tarda y cuánto cuesta el envío?",""],
+ ["¿Puedo cambiar la talla o devolverlo?",""]
+];
+</script>
+<script>{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const usd=n=>'US$'+n;
+$('lista').innerHTML=PRODUCTOS.map((p,i)=>{const N=esc(p.nombre);
+ return `<li><h3>${N}</h3><p>${usd(p.arriba+p.abajo)}</p>${PROXIMAMENTE||p.agotado?`<span class="pronto">${PROXIMAMENTE?'Próximamente':'Agotado'}</span>`:`<button class="btn" data-i="${i}" aria-label="Comprar ${N}">Comprar</button>`}</li>`}).join('');
+$('lista').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)abrir(+b.dataset.i)});
+/* checkout de demostración: todo vive en esta ventana y se borra al cerrarla */
+const C=$('caja'),P=[...C.querySelectorAll('[data-p]')],PZ=[['arriba','Parte de arriba'],['abajo','Parte de abajo']];let prod;
+const talla=k=>C.querySelector(`[name=t-${k}]:checked`)?.value;
+const elegidas=()=>PZ.filter(([k])=>$('q-'+k).checked);
+function resumen(){const e=elegidas();$('r-lin').innerHTML=e.map(([k,n])=>`<div><dt style="font:inherit">${k==='arriba'?'Arriba':'Abajo'}${talla(k)?', talla '+esc(talla(k)):''}</dt><dd>${usd(prod[k])}</dd></div>`).join('')+`<div><dt style="font:inherit">Envío</dt><dd>Por confirmar</dd></div><div class="tot"><dt style="font:inherit">Total sin envío</dt><dd>${usd(e.reduce((a,[k])=>a+prod[k],0))}</dd></div>`}
+function paso(n){P.forEach((x,i)=>x.hidden=i!==n);[...$('migas').children].forEach((l,i)=>i===n?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current'));C.scrollTop=0;P[n].querySelector('h2').focus({preventScroll:true})}
+function abrir(i){if(PROXIMAMENTE)return;prod=PRODUCTOS[i];$('r-nom').textContent=prod.nombre;
+ $('piezas').innerHTML=PZ.map(([k,n])=>`<fieldset><legend class="pieza" style="float:left;width:100%;padding:0"><label class="pieza" style="width:100%"><input type="checkbox" id="q-${k}" checked>${n}<span>${usd(prod[k])}</span></label></legend><div class="tl" style="clear:both" role="radiogroup" aria-label="Talla de la ${n.toLowerCase()}">${prod.tallas.map(t=>`<label><input type="radio" name="t-${k}" id="t-${k}-${esc(t)}" value="${esc(t)}">${esc(t)}</label>`).join('')}</div></fieldset>`).join('');
+ C.showModal();document.documentElement.style.overflow='hidden';resumen();paso(0)}
+$('piezas').addEventListener('change',e=>{const k=e.target.name?.slice(2);if(k)$('q-'+k).checked=true;P[0].querySelector('.err').textContent='';resumen()});
+P[0].addEventListener('submit',e=>{e.preventDefault();const s=elegidas(),f=s.filter(([k])=>!talla(k)),m=!s.length?'Elige al menos una pieza.':f.length?'Elige la talla de la '+f.map(x=>x[1].toLowerCase()).join(' y de la ')+'.':'';P[0].querySelector('.err').textContent=m;if(!m)paso(1)});
+P[1].addEventListener('submit',e=>{e.preventDefault();const m=[...P[1].querySelectorAll('input')].find(x=>!x.checkValidity()||x.required&&!x.value.trim());
+ P[1].querySelector('.err').textContent=m?(m.type==='email'&&m.value?'Revisa el correo electrónico.':'Falta este dato: '+m.parentNode.firstChild.textContent.toLowerCase()+'.'):'';if(m)return m.focus();
+ $('envio').textContent=['nombre','dir','ciudad','prov','cp','pais'].map(k=>$('c-'+k).value.trim()).filter(Boolean).join(', ');paso(2)});
+P[2].addEventListener('submit',e=>{e.preventDefault();$('gracias').textContent='Gracias, '+$('c-nombre').value.trim().split(/\s+/)[0];paso(3)});
+$('ejemplo').addEventListener('click',()=>{for(const [k,v] of Object.entries({nombre:'Clienta de Ejemplo',correo:'clienta@example.com',tel:'555 0100',dir:'Calle de Ejemplo 1',ciudad:'Santo Domingo',prov:'Distrito Nacional',cp:'',pais:'República Dominicana'}))$('c-'+k).value=v;P[1].querySelector('.err').textContent=''});
+C.addEventListener('click',e=>{const b=e.target.closest('[data-ir]');if(b)paso(+b.dataset.ir)});
+for(const b of ['cerrar','fin'])$(b).addEventListener('click',()=>{C.close();limpiar()});
+const limpiar=()=>{document.documentElement.style.overflow='';P[1].reset();$('envio').textContent=$('gracias').textContent='';C.querySelectorAll('.err').forEach(x=>x.textContent='')};
+C.addEventListener('close',limpiar);
+$('faq').innerHTML=DUDAS.filter(d=>d[1]||!PROXIMAMENTE).map(([a,b])=>`<details><summary>${esc(a)}</summary><p>${b?esc(b):'Respuesta pendiente de confirmar.'}</p></details>`).join('');
+$('lanza').hidden=!PROXIMAMENTE;$('aviso').hidden=PROXIMAMENTE||!PAGO_DEMO&&DUDAS.every(d=>d[1]);
+}</script></body></html>
